@@ -29,25 +29,35 @@
     back.classList.toggle("hidden", !showBack);
   }
 
+  function moduleCard(m) {
+    const best = state[m.id + "-best"];
+    const lessons = state[m.id + "-lessons"] ? Object.keys(state[m.id + "-lessons"]).length : 0;
+    return el("button", { class: "card", onclick: () => { location.hash = "#" + m.id; } }, [
+      el("strong", { text: m.title }),
+      el("span", {
+        class: "muted",
+        text: (m.notes ? m.notes.length + " sections" : "Quiz only") +
+          " · " + m.quiz.length + " questions" +
+          (best !== undefined ? " · best " + best + "/" + m.quiz.length : "") +
+          (lessons ? " · " + lessons + " read" : "")
+      })
+    ]);
+  }
+
   function home() {
     location.hash = "";
     setHeader("Netacad Study", false);
-    app.replaceChildren(
-      el("p", { class: "muted", text: data.course }),
-      ...data.modules.map((m) => {
-        const best = state[m.id + "-best"];
-        const done = state[m.id + "-lessons"] ? Object.keys(state[m.id + "-lessons"]).length : 0;
-        return el("button", { class: "card", onclick: () => { location.hash = "#" + m.id; } }, [
-          el("strong", { text: m.title }),
-          el("span", {
-            class: "muted",
-            text: (m.notes ? m.notes.length + " sections" : "Quiz only") +
-              (best !== undefined ? " · best quiz " + best + "/" + m.quiz.length : "") +
-              (done ? " · " + done + " read" : "")
-          })
-        ]);
-      })
-    );
+    const items = [el("p", { class: "muted", text: data.course })];
+    let lastGroup = null;
+    data.modules.forEach((m) => {
+      const group = m.group || "Other";
+      if (group !== lastGroup) {
+        items.push(el("h2", { class: "group", text: group }));
+        lastGroup = group;
+      }
+      items.push(moduleCard(m));
+    });
+    app.replaceChildren(...items);
   }
 
   function moduleView(id) {
@@ -58,7 +68,7 @@
     const body = el("section");
     const tabNames = [];
     if (m.notes) tabNames.push(["notes", "Notes"]);
-    if (m.glossary.length) tabNames.push(["glossary", "Glossary"]);
+    if (m.glossary && m.glossary.length) tabNames.push(["glossary", "Glossary"]);
     tabNames.push(["quiz", "Quiz"]);
 
     function show(tab) {
@@ -94,7 +104,6 @@
   }
 
   function glossaryView(m) {
-    // Simple flashcards: tap to reveal the German term and meaning.
     return [
       el("p", { class: "muted", text: "Tap a card to see the German term." }),
       ...m.glossary.map((g) => el("button", {
@@ -107,6 +116,8 @@
     ];
   }
 
+  const LEVEL_LABEL = { easy: "Easy", tricky: "Tricky", interview: "Interview", exam: "Exam-style" };
+
   function quizView(m) {
     const picked = [];
     const form = el("div", { class: "quiz" });
@@ -114,7 +125,10 @@
     let submitted = false;
 
     m.quiz.forEach((item, qi) => {
-      const qEl = el("fieldset", { class: "question" }, [el("legend", { text: (qi + 1) + ". " + item.q })]);
+      const legend = [];
+      if (item.level) legend.push(el("span", { class: "level " + item.level, text: LEVEL_LABEL[item.level] || item.level }));
+      legend.push(document.createTextNode(" " + (qi + 1) + ". " + item.q));
+      const qEl = el("fieldset", { class: "question" }, [el("legend", {}, legend)]);
       item.options.forEach((opt, oi) => {
         qEl.append(el("label", { class: "option" }, [
           el("input", {

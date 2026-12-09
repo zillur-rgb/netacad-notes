@@ -6,6 +6,7 @@ window.STUDY_DATA = {
   modules: [
     {
       id: "m1",
+      group: "Network Support and Security",
       title: "Module 1: Network Support",
       notes: null,
       glossary: [],
@@ -44,6 +45,7 @@ window.STUDY_DATA = {
     },
     {
       id: "m2",
+      group: "Network Support and Security",
       title: "Module 2: Cybersecurity Threats and Attacks",
       notes: null,
       glossary: [],
@@ -82,6 +84,7 @@ window.STUDY_DATA = {
     },
     {
       id: "m3",
+      group: "Network Support and Security",
       title: "Module 3: Network Security",
       notes: [
         {
