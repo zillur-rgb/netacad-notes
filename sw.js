@@ -1,5 +1,9 @@
-const CACHE = "netacad-study-v1";
-const FILES = ["./", "index.html", "styles.css", "app.js", "data.js", "manifest.webmanifest", "icon.svg"];
+const CACHE = "netacad-study-v2";
+const FILES = [
+  "./", "index.html", "styles.css", "app.js", "data.js", "manifest.webmanifest", "icon.svg",
+  "content/nb-05-07.js", "content/nb-08-10.js", "content/nb-11-13.js",
+  "content/nb-14-17.js", "content/course4-extra-quizzes.js"
+];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)));
