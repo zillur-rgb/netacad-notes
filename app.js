@@ -8,8 +8,11 @@
   // Modules whose notes are copied from Notion. Each file lives in content/md/.
   const MD = {
     nb05: "nb05.md", nb06: "nb06.md", nb08: "nb08.md", nb09: "nb09.md",
-    nb12: "nb12.md", nb14: "nb14.md", nb15: "nb15.md", nb16: "nb16.md", nb17: "nb17.md"
+    nb12: "nb12.md", nb14: "nb14.md", nb15: "nb15.md", nb16: "nb16.md", nb17: "nb17.md",
+    m1: "c4m01.md", m2: "c4m02.md", m3: "c4m03.md"
   };
+  for (let i = 1; i <= 12; i++) { const id = "c2m" + String(i).padStart(2, "0"); MD[id] = id + ".md"; }
+  for (let i = 1; i <= 7; i++) { const id = "c3m" + String(i).padStart(2, "0"); MD[id] = id + ".md"; }
   const LEVEL_LABEL = { easy: "Easy", tricky: "Tricky", interview: "Interview", exam: "Exam-style" };
 
   function load() {
@@ -162,7 +165,7 @@
       el("strong", { text: m.title }),
       el("span", {
         class: "muted",
-        text: (m.notes ? m.notes.length + " sections" : "Quiz only") +
+        text: (MD[m.id] ? "Notes · Glossary · Interview" : (m.notes && m.notes.length ? m.notes.length + " sections" : "Quiz only")) +
           " · " + m.quiz.length + " questions" +
           (best !== undefined ? " · best " + best + "/" + m.quiz.length : "") +
           (lessons ? " · " + lessons + " read" : "")
@@ -172,10 +175,10 @@
 
   // Network Technician path: four courses. Each module belongs to one course by its id.
   const COURSES = [
-    { name: "Course 1: Networking Basics", match: (m) => /^nb\d/.test(m.id), note: "Modules 1 to 4 are not written yet." },
-    { name: "Course 2: Network Support", match: () => false, note: "Not written yet." },
-    { name: "Course 3: Cybersecurity", match: () => false, note: "Not written yet." },
-    { name: "Course 4: Network Security", match: (m) => /^m\d+$/.test(m.id), note: "" }
+    { name: "Course 1: Networking Basics", match: (m) => /^nb\d/.test(m.id) },
+    { name: "Course 2: Networking Devices and Initial Configuration", match: (m) => /^c2m/.test(m.id) },
+    { name: "Course 3: Network Addressing and Basic Troubleshooting", match: (m) => /^c3m/.test(m.id) },
+    { name: "Course 4: Network Support and Security", match: (m) => /^m\d+$/.test(m.id) }
   ];
 
   function home() {
@@ -184,7 +187,7 @@
     const items = [el("p", { class: "muted", text: "Network Technician path · 4 courses" })];
     COURSES.forEach((course) => {
       items.push(el("h2", { class: "group", text: course.name }));
-      const mods = data.modules.filter(course.match);
+      const mods = data.modules.filter(course.match).sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
       if (!mods.length) {
         items.push(el("p", { class: "muted", text: course.note || "No modules yet." }));
         return;

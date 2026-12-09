@@ -1,11 +1,12 @@
-const CACHE = "netacad-study-v3";
+const CACHE = "netacad-study-v4";
+const MD = ["nb05", "nb06", "nb08", "nb09", "nb12", "nb14", "nb15", "nb16", "nb17", "c4m01", "c4m02", "c4m03"];
+for (let i = 1; i <= 12; i++) MD.push("c2m" + String(i).padStart(2, "0"));
+for (let i = 1; i <= 7; i++) MD.push("c3m" + String(i).padStart(2, "0"));
 const FILES = [
   "./", "index.html", "styles.css", "md.css", "app.js", "data.js", "manifest.webmanifest", "icon.svg",
-  "content/nb-05-07.js", "content/nb-08-10.js", "content/nb-11-13.js",
-  "content/nb-14-17.js", "content/course4-extra-quizzes.js",
-  "content/md/nb05.md", "content/md/nb06.md", "content/md/nb08.md", "content/md/nb09.md",
-  "content/md/nb12.md", "content/md/nb14.md", "content/md/nb15.md", "content/md/nb16.md", "content/md/nb17.md"
-];
+  "content/nb-05-07.js", "content/nb-08-10.js", "content/nb-11-13.js", "content/nb-14-17.js",
+  "content/course4-extra-quizzes.js", "content/nb-extra.js", "content/course2.js", "content/course3.js"
+].concat(MD.map((m) => "content/md/" + m + ".md"));
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)));
@@ -19,8 +20,16 @@ self.addEventListener("activate", (e) => {
   self.clients.claim();
 });
 
-// Cache-first for the app shell; falls back to network.
+// Network first, so new versions appear right away; the cache is the offline fallback.
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
-  e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request)));
+  e.respondWith(
+    fetch(e.request)
+      .then((res) => {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put(e.request, copy));
+        return res;
+      })
+      .catch(() => caches.match(e.request))
+  );
 });
