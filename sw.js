@@ -1,5 +1,5 @@
-const CACHE = "netacad-study-v4";
-const MD = ["nb05", "nb06", "nb08", "nb09", "nb12", "nb14", "nb15", "nb16", "nb17", "c4m01", "c4m02", "c4m03"];
+const CACHE = "netacad-study-v5";
+const MD = ["nb05", "nb06", "nb07", "nb08", "nb09", "nb10", "nb11", "nb12", "nb13", "nb14", "nb15", "nb16", "nb17", "c4m01", "c4m02", "c4m03"];
 for (let i = 1; i <= 12; i++) MD.push("c2m" + String(i).padStart(2, "0"));
 for (let i = 1; i <= 7; i++) MD.push("c3m" + String(i).padStart(2, "0"));
 const FILES = [

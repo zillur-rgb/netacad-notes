@@ -11,3 +11,14 @@
 #app section > p, #app section > ul, #app section > ol, #app section > h3, #app section > blockquote, #app section > .table-wrap {
   line-height: 1.5;
 }
+
+/* Collapsible course sections on the home screen */
+details.course { margin: 0.6rem 0; border: 1px solid rgba(127,127,127,0.35); border-radius: 10px; overflow: hidden; }
+details.course > summary { cursor: pointer; list-style: none; padding: 0.9rem 1rem; font-weight: 600; display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; background: rgba(127,127,127,0.08); }
+details.course > summary::-webkit-details-marker { display: none; }
+details.course > summary::before { content: "▸"; margin-right: 0.4rem; transition: transform 0.15s; }
+details.course[open] > summary::before { transform: rotate(90deg); }
+details.course > summary .course-name { flex: 1; }
+details.course > summary .course-count { font-weight: 400; font-size: 0.85rem; white-space: nowrap; }
+details.course > .card { margin: 0.5rem 0.7rem; width: calc(100% - 1.4rem); }
+details.course[open] { padding-bottom: 0.4rem; }

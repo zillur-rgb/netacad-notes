@@ -7,8 +7,8 @@
 
   // Modules whose notes are copied from Notion. Each file lives in content/md/.
   const MD = {
-    nb05: "nb05.md", nb06: "nb06.md", nb08: "nb08.md", nb09: "nb09.md",
-    nb12: "nb12.md", nb14: "nb14.md", nb15: "nb15.md", nb16: "nb16.md", nb17: "nb17.md",
+    nb05: "nb05.md", nb06: "nb06.md", nb07: "nb07.md", nb08: "nb08.md", nb09: "nb09.md",
+    nb10: "nb10.md", nb11: "nb11.md", nb12: "nb12.md", nb13: "nb13.md", nb14: "nb14.md", nb15: "nb15.md", nb16: "nb16.md", nb17: "nb17.md",
     m1: "c4m01.md", m2: "c4m02.md", m3: "c4m03.md"
   };
   for (let i = 1; i <= 12; i++) { const id = "c2m" + String(i).padStart(2, "0"); MD[id] = id + ".md"; }
@@ -185,14 +185,18 @@
     location.hash = "";
     setHeader("Network Technician", false);
     const items = [el("p", { class: "muted", text: "Network Technician path · 4 courses" })];
-    COURSES.forEach((course) => {
-      items.push(el("h2", { class: "group", text: course.name }));
+    // Each course is a collapsible section. Closed by default; the app remembers which ones you opened.
+    const open = state.openCourses || (state.openCourses = {});
+    COURSES.forEach((course, ci) => {
       const mods = data.modules.filter(course.match).sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
-      if (!mods.length) {
-        items.push(el("p", { class: "muted", text: course.note || "No modules yet." }));
-        return;
-      }
-      mods.forEach((m) => items.push(moduleCard(m)));
+      const summary = el("summary", {}, [
+        el("span", { class: "course-name", text: course.name }),
+        el("span", { class: "muted course-count", text: mods.length + " modules" })
+      ]);
+      const box = el("details", { class: "course" }, [summary, ...mods.map(moduleCard)]);
+      if (open[ci]) box.open = true;
+      box.addEventListener("toggle", () => { open[ci] = box.open; save(state); });
+      items.push(box);
     });
     app.replaceChildren(...items);
   }
