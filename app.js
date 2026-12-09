@@ -170,18 +170,26 @@
     ]);
   }
 
+  // Network Technician path: four courses. Each module belongs to one course by its id.
+  const COURSES = [
+    { name: "Course 1: Networking Basics", match: (m) => /^nb\d/.test(m.id), note: "Modules 1 to 4 are not written yet." },
+    { name: "Course 2: Network Support", match: () => false, note: "Not written yet." },
+    { name: "Course 3: Cybersecurity", match: () => false, note: "Not written yet." },
+    { name: "Course 4: Network Security", match: (m) => /^m\d+$/.test(m.id), note: "" }
+  ];
+
   function home() {
     location.hash = "";
-    setHeader("Netacad Study", false);
-    const items = [el("p", { class: "muted", text: data.course })];
-    let lastGroup = null;
-    data.modules.forEach((m) => {
-      const group = m.group || "Other";
-      if (group !== lastGroup) {
-        items.push(el("h2", { class: "group", text: group }));
-        lastGroup = group;
+    setHeader("Network Technician", false);
+    const items = [el("p", { class: "muted", text: "Network Technician path · 4 courses" })];
+    COURSES.forEach((course) => {
+      items.push(el("h2", { class: "group", text: course.name }));
+      const mods = data.modules.filter(course.match);
+      if (!mods.length) {
+        items.push(el("p", { class: "muted", text: course.note || "No modules yet." }));
+        return;
       }
-      items.push(moduleCard(m));
+      mods.forEach((m) => items.push(moduleCard(m)));
     });
     app.replaceChildren(...items);
   }
