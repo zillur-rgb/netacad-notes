@@ -5,6 +5,13 @@
   const back = document.getElementById("back");
   const KEY = "netacad-study-v1";
 
+  // Modules whose notes are copied from Notion. Each file lives in content/md/.
+  const MD = {
+    nb05: "nb05.md", nb06: "nb06.md", nb08: "nb08.md", nb09: "nb09.md",
+    nb12: "nb12.md", nb14: "nb14.md", nb15: "nb15.md", nb16: "nb16.md", nb17: "nb17.md"
+  };
+  const LEVEL_LABEL = { easy: "Easy", tricky: "Tricky", interview: "Interview", exam: "Exam-style" };
+
   function load() {
     try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
   }
@@ -29,6 +36,124 @@
     title.textContent = text;
     back.classList.toggle("hidden", !showBack);
   }
+
+  // ---- Markdown rendering (headings, lists, tables, bold, italics, code) ----
+
+  function inline(text) {
+    const nodes = [];
+    const re = /(\*\*[^*]+\*\*|`[^`]+`|\*[^*\s][^*]*\*)/g;
+    let last = 0;
+    let m;
+    while ((m = re.exec(text)) !== null) {
+      if (m.index > last) nodes.push(document.createTextNode(text.slice(last, m.index)));
+      const t = m[0];
+      if (t.startsWith("**")) nodes.push(el("strong", { text: t.slice(2, -2) }));
+      else if (t.startsWith("`")) nodes.push(el("code", { text: t.slice(1, -1) }));
+      else nodes.push(el("em", { text: t.slice(1, -1) }));
+      last = m.index + t.length;
+    }
+    if (last < text.length) nodes.push(document.createTextNode(text.slice(last)));
+    return nodes;
+  }
+
+  function indentOf(line) { return line.match(/^\s*/)[0].length; }
+  function isListItem(line) { return /^\s*(?:-|\d+\.) /.test(line); }
+  function isBlockStart(line) {
+    return line.startsWith("### ") || line.startsWith("|") || isListItem(line) || line.startsWith("> ");
+  }
+
+  function parseList(lines, i, indent) {
+    const ordered = /^\s*\d+\. /.test(lines[i]);
+    const list = el(ordered ? "ol" : "ul");
+    while (i < lines.length) {
+      const m = lines[i].match(/^(\s*)(?:-|\d+\.) (.*)$/);
+      if (!m || m[1].length !== indent) break;
+      const li = el("li", {}, inline(m[2]));
+      i++;
+      if (i < lines.length) {
+        const n = lines[i].match(/^(\s*)(?:-|\d+\.) /);
+        if (n && n[1].length > indent) {
+          const sub = parseList(lines, i, n[1].length);
+          li.append(sub.node);
+          i = sub.next;
+        }
+      }
+      list.append(li);
+    }
+    return { node: list, next: i };
+  }
+
+  function renderTable(rows) {
+    const cells = (r) => r.split("|").slice(1, -1).map((c) => c.trim());
+    const body = rows.filter((r) => !/^\|\s*-{3,}/.test(r));
+    const head = body[0];
+    const rest = body.slice(1);
+    const thead = el("thead", {}, [el("tr", {}, cells(head).map((c) => el("th", {}, inline(c))))]);
+    const tbody = el("tbody", {}, rest.map((r) => el("tr", {}, cells(r).map((c) => el("td", {}, inline(c))))));
+    return el("div", { class: "table-wrap" }, [el("table", {}, [thead, tbody])]);
+  }
+
+  function renderBlocks(lines) {
+    const out = [];
+    let i = 0;
+    while (i < lines.length) {
+      const line = lines[i];
+      if (!line.trim()) { i++; continue; }
+      if (line.startsWith("### ")) { out.push(el("h3", {}, inline(line.slice(4)))); i++; continue; }
+      if (line.startsWith("|")) {
+        const rows = [];
+        while (i < lines.length && lines[i].startsWith("|")) { rows.push(lines[i]); i++; }
+        out.push(renderTable(rows));
+        continue;
+      }
+      if (isListItem(line)) {
+        const r = parseList(lines, i, indentOf(line));
+        out.push(r.node);
+        i = r.next;
+        continue;
+      }
+      if (line.startsWith("> ")) { out.push(el("blockquote", {}, inline(line.slice(2)))); i++; continue; }
+      const buf = [];
+      while (i < lines.length && lines[i].trim() && !isBlockStart(lines[i])) { buf.push(lines[i].trim()); i++; }
+      if (buf.length) out.push(el("p", {}, inline(buf.join(" "))));
+      else i++;
+    }
+    return out;
+  }
+
+  // Splits a Notion page into notes, glossary rows and the German interview tip.
+  function parseModule(m, text) {
+    const sections = [];
+    let cur = { heading: "Overview", lines: [] };
+    text.split("\n").forEach((line) => {
+      if (line.startsWith("## ")) {
+        sections.push(cur);
+        cur = { heading: line.slice(3).trim(), lines: [] };
+      } else {
+        cur.lines.push(line);
+      }
+    });
+    sections.push(cur);
+
+    const glossSec = sections.find((s) => /^Glossary/i.test(s.heading));
+    const interviewSec = sections.find((s) => /^Interview tip/i.test(s.heading));
+
+    m.glossary = [];
+    if (glossSec) {
+      const rows = glossSec.lines.filter((l) => l.startsWith("|") && !/^\|\s*-{3,}/.test(l));
+      rows.slice(1).forEach((r) => {
+        const c = r.split("|").slice(1, -1).map((x) => x.trim());
+        if (c[0]) m.glossary.push({ en: c[0], de: c[1] || "", meaning: c[2] || "" });
+      });
+    }
+    m.interview = interviewSec ? interviewSec.lines : null;
+    m.notes = sections
+      .filter((s) => s !== glossSec && s !== interviewSec && s.lines.some((l) => l.trim()))
+      .map((s) => ({ heading: s.heading, lines: s.lines }));
+    m.parsed = true;
+  }
+
+  // ---- Screens ----
 
   function moduleCard(m) {
     const best = state[m.id + "-best"];
@@ -61,15 +186,28 @@
     app.replaceChildren(...items);
   }
 
-  function moduleView(id) {
+  async function moduleView(id) {
     const m = data.modules.find((x) => x.id === id);
     if (!m) return home();
     setHeader(m.title, true);
+    if (MD[m.id] && !m.parsed) {
+      app.replaceChildren(el("p", { class: "muted", text: "Loading notes…" }));
+      try {
+        const r = await fetch("content/md/" + MD[m.id]);
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        parseModule(m, await r.text());
+      } catch (e) {
+        app.replaceChildren(el("p", { class: "muted", text: "Could not load the notes. Check your connection and reload." }));
+        return;
+      }
+    }
+
     const tabs = el("nav", { class: "tabs" });
     const body = el("section");
     const tabNames = [];
-    if (m.notes) tabNames.push(["notes", "Notes"]);
+    if (m.notes && m.notes.length) tabNames.push(["notes", "Notes"]);
     if (m.glossary && m.glossary.length) tabNames.push(["glossary", "Glossary"]);
+    if (m.interview) tabNames.push(["interview", "Interview (DE)"]);
     tabNames.push(["quiz", "Quiz"]);
 
     function show(tab) {
@@ -79,6 +217,7 @@
       body.replaceChildren();
       if (tab === "notes") body.append(...notesView(m));
       if (tab === "glossary") body.append(...glossaryView(m));
+      if (tab === "interview") body.append(...renderBlocks(m.interview));
       if (tab === "quiz") body.append(...quizView(m));
     }
     app.replaceChildren(tabs, body);
@@ -89,9 +228,10 @@
     const read = state[m.id + "-lessons"] || (state[m.id + "-lessons"] = {});
     return m.notes.map((s, i) => {
       const key = String(i);
+      const content = s.lines ? renderBlocks(s.lines) : [el("p", { text: s.text })];
       return el("article", { class: "note" + (read[key] ? " read" : "") }, [
         el("h2", { text: s.heading }),
-        el("p", { text: s.text }),
+        ...content,
         el("label", { class: "check" }, [
           el("input", {
             type: "checkbox",
@@ -106,18 +246,16 @@
 
   function glossaryView(m) {
     return [
-      el("p", { class: "muted", text: "Tap a card to see the German term." }),
+      el("p", { class: "muted", text: "Tap a card to see the German term and its meaning." }),
       ...m.glossary.map((g) => el("button", {
         class: "flash",
         onclick: (e) => { e.currentTarget.classList.toggle("open"); }
       }, [
         el("strong", { text: g.en }),
-        el("span", { class: "back", text: g.de + " — " + g.meaning })
+        el("span", { class: "back", text: (g.de ? g.de + " — " : "") + g.meaning })
       ]))
     ];
   }
-
-  const LEVEL_LABEL = { easy: "Easy", tricky: "Tricky", interview: "Interview", exam: "Exam-style" };
 
   function quizView(m) {
     const picked = [];

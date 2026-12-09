@@ -1,8 +1,10 @@
-const CACHE = "netacad-study-v2";
+const CACHE = "netacad-study-v3";
 const FILES = [
-  "./", "index.html", "styles.css", "app.js", "data.js", "manifest.webmanifest", "icon.svg",
+  "./", "index.html", "styles.css", "md.css", "app.js", "data.js", "manifest.webmanifest", "icon.svg",
   "content/nb-05-07.js", "content/nb-08-10.js", "content/nb-11-13.js",
-  "content/nb-14-17.js", "content/course4-extra-quizzes.js"
+  "content/nb-14-17.js", "content/course4-extra-quizzes.js",
+  "content/md/nb05.md", "content/md/nb06.md", "content/md/nb08.md", "content/md/nb09.md",
+  "content/md/nb12.md", "content/md/nb14.md", "content/md/nb15.md", "content/md/nb16.md", "content/md/nb17.md"
 ];
 
 self.addEventListener("install", (e) => {
