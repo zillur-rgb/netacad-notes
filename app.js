@@ -7,6 +7,7 @@
 
   // Modules whose notes are copied from Notion. Each file lives in content/md/.
   const MD = {
+    nb01: "nb01.md", nb02: "nb02.md", nb03: "nb03.md", nb04: "nb04.md",
     nb05: "nb05.md", nb06: "nb06.md", nb07: "nb07.md", nb08: "nb08.md", nb09: "nb09.md",
     nb10: "nb10.md", nb11: "nb11.md", nb12: "nb12.md", nb13: "nb13.md", nb14: "nb14.md", nb15: "nb15.md", nb16: "nb16.md", nb17: "nb17.md",
     m1: "c4m01.md", m2: "c4m02.md", m3: "c4m03.md"
