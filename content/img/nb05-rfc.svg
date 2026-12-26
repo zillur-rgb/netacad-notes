@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="240" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">How an internet standard is born</text>
+  <text x="360.0" y="226" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">The IETF publishes internet RFCs. Every RFC has a number, so changes can be tracked.</text>
+  <rect x="20" y="60" width="155" height="125" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="97.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">💡</text>
+  <text x="97.5" y="114" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">Proposal</text>
+  <text x="97.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">someone suggests</text>
+  <text x="97.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">a new standard</text>
+  <line x1="177" y1="122" x2="193" y2="122" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="195" y="60" width="155" height="125" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="272.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🧪</text>
+  <text x="272.5" y="114" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">Discuss + test</text>
+  <text x="272.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">experts improve</text>
+  <text x="272.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">it together</text>
+  <line x1="352" y1="122" x2="368" y2="122" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="370" y="60" width="155" height="125" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="447.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">📄</text>
+  <text x="447.5" y="114" fill="#c77dff" font-size="14" font-weight="700" text-anchor="middle">RFC</text>
+  <text x="447.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">written down as a</text>
+  <text x="447.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">numbered document</text>
+  <line x1="527" y1="122" x2="543" y2="122" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="545" y="60" width="155" height="125" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="622.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">✅</text>
+  <text x="622.5" y="114" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">Published</text>
+  <text x="622.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">by the IETF;</text>
+  <text x="622.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">everyone can use it</text>
+</svg>
