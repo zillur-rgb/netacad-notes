@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Same job, different tool: ARP (IPv4) and ND (IPv6)</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Both answer: "I know your IP address. What is your MAC address?"</text>
+  <rect x="25" y="55" width="325" height="205" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="187.5" y="79" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">IPv4: ARP</text>
+  <text x="187.5" y="97" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">ARP Request → to EVERYONE</text>
+  <text x="187.5" y="114" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">(broadcast FF:FF:FF:FF:FF:FF)</text>
+  <text x="187.5" y="131" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle"></text>
+  <text x="187.5" y="148" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">ARP Reply ← "that's me,</text>
+  <text x="187.5" y="165" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">here is my MAC"</text>
+  <text x="187.5" y="182" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle"></text>
+  <text x="187.5" y="199" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">every PC must stop and look</text>
+  <rect x="370" y="55" width="325" height="205" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="532.5" y="79" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">IPv6: Neighbor Discovery</text>
+  <text x="532.5" y="97" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Neighbor Solicitation (NS)</text>
+  <text x="532.5" y="114" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">→ to a SMALL multicast group</text>
+  <text x="532.5" y="131" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle"></text>
+  <text x="532.5" y="148" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Neighbor Advertisement (NA)</text>
+  <text x="532.5" y="165" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">← "that's me, here is my MAC"</text>
+  <text x="532.5" y="182" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle"></text>
+  <text x="532.5" y="199" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">other PCs can ignore it</text>
+</svg>
