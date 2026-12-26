@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="330" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Which cable for which connection?</text>
+  <text x="360.0" y="316" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Modern ports with auto-MDIX fix the wrong straight/crossover choice by themselves.</text>
+  <rect x="20" y="58" width="680" height="52" rx="10" fill="#0d1b2a" stroke="#1f3a57" stroke-width="2"/>
+  <text x="60" y="91" fill="#e8eef5" font-size="20" font-weight="400" text-anchor="middle">💻</text>
+  <text x="110" y="89" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">PC</text>
+  <line x1="150" y1="84" x2="270" y2="84" stroke="#4cc9f0" stroke-width="4"/>
+  <text x="310" y="91" fill="#e8eef5" font-size="20" font-weight="400" text-anchor="middle">🔀</text>
+  <text x="370" y="89" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">Switch</text>
+  <text x="440" y="80" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="start">Straight-through</text>
+  <text x="440" y="98" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="start">same wiring at both ends (T568B–T568B)</text>
+  <rect x="20" y="120" width="680" height="52" rx="10" fill="#0d1b2a" stroke="#1f3a57" stroke-width="2"/>
+  <text x="60" y="153" fill="#e8eef5" font-size="20" font-weight="400" text-anchor="middle">🔀</text>
+  <text x="110" y="151" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">Switch</text>
+  <line x1="150" y1="146" x2="270" y2="146" stroke="#4cc9f0" stroke-width="4"/>
+  <text x="310" y="153" fill="#e8eef5" font-size="20" font-weight="400" text-anchor="middle">📡</text>
+  <text x="370" y="151" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">Router</text>
+  <text x="440" y="142" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="start">Straight-through</text>
+  <text x="440" y="160" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="start">different kinds of device</text>
+  <rect x="20" y="182" width="680" height="52" rx="10" fill="#0d1b2a" stroke="#1f3a57" stroke-width="2"/>
+  <text x="60" y="215" fill="#e8eef5" font-size="20" font-weight="400" text-anchor="middle">🔀</text>
+  <text x="110" y="213" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">Switch</text>
+  <line x1="150" y1="208" x2="270" y2="208" stroke="#f4a261" stroke-width="4"/>
+  <text x="310" y="215" fill="#e8eef5" font-size="20" font-weight="400" text-anchor="middle">🔀</text>
+  <text x="370" y="213" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">Switch</text>
+  <text x="440" y="204" fill="#f4a261" font-size="14" font-weight="700" text-anchor="start">Crossover</text>
+  <text x="440" y="222" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="start">same kind of device (T568A–T568B)</text>
+  <rect x="20" y="244" width="680" height="52" rx="10" fill="#0d1b2a" stroke="#1f3a57" stroke-width="2"/>
+  <text x="60" y="277" fill="#e8eef5" font-size="20" font-weight="400" text-anchor="middle">💻</text>
+  <text x="110" y="275" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">PC</text>
+  <line x1="150" y1="270" x2="270" y2="270" stroke="#c77dff" stroke-width="4"/>
+  <text x="310" y="277" fill="#e8eef5" font-size="20" font-weight="400" text-anchor="middle">⚙️</text>
+  <text x="370" y="275" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">Router console</text>
+  <text x="440" y="266" fill="#c77dff" font-size="14" font-weight="700" text-anchor="start">Rollover (console)</text>
+  <text x="440" y="284" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="start">Cisco cable for setup via console port</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Three kinds of copper cable</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">UTP is the normal LAN cable. STP adds a shield. Coax is for cable TV/internet and antennas.</text>
+  <rect x="25" y="55" width="210" height="215" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="130.0" y="79" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">UTP</text>
+  <text x="130.0" y="97" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Unshielded Twisted Pair</text>
+  <text x="130.0" y="114" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">4 twisted pairs</text>
+  <text x="130.0" y="131" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">RJ-45 plug</text>
+  <text x="130.0" y="148" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">most common LAN cable</text>
+  <rect x="255" y="55" width="210" height="215" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="360.0" y="79" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">STP</text>
+  <text x="360.0" y="97" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Shielded Twisted Pair</text>
+  <text x="360.0" y="114" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">pairs + foil/braid shield</text>
+  <text x="360.0" y="131" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">better against noise</text>
+  <text x="360.0" y="148" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">costs more, must be grounded</text>
+  <rect x="485" y="55" width="210" height="215" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="590.0" y="79" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">Coaxial</text>
+  <text x="590.0" y="97" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">one copper core</text>
+  <text x="590.0" y="114" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">insulation + shield + jacket</text>
+  <text x="590.0" y="131" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">cable TV &amp; cable internet</text>
+  <text x="590.0" y="148" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">antenna connections</text>
+  <circle cx="130" cy="215" r="34" fill="#1f3a57" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="120" cy="205" r="6" fill="#f4a261" stroke="#f4a261" stroke-width="1"/>
+  <circle cx="140" cy="205" r="6" fill="#52b788" stroke="#52b788" stroke-width="1"/>
+  <circle cx="120" cy="225" r="6" fill="#4cc9f0" stroke="#4cc9f0" stroke-width="1"/>
+  <circle cx="140" cy="225" r="6" fill="#c77dff" stroke="#c77dff" stroke-width="1"/>
+  <circle cx="360" cy="215" r="34" fill="#1f3a57" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="360" cy="215" r="29" fill="none" stroke="#ffd166" stroke-width="2"/>
+  <circle cx="350" cy="205" r="6" fill="#f4a261" stroke="#f4a261" stroke-width="1"/>
+  <circle cx="370" cy="205" r="6" fill="#52b788" stroke="#52b788" stroke-width="1"/>
+  <circle cx="350" cy="225" r="6" fill="#4cc9f0" stroke="#4cc9f0" stroke-width="1"/>
+  <circle cx="370" cy="225" r="6" fill="#c77dff" stroke="#c77dff" stroke-width="1"/>
+  <circle cx="590" cy="215" r="34" fill="#1f3a57" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="590" cy="215" r="26" fill="none" stroke="#ffd166" stroke-width="2"/>
+  <circle cx="590" cy="215" r="17" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="590" cy="215" r="5" fill="#f4a261" stroke="#f4a261" stroke-width="2"/>
+</svg>

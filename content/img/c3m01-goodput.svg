@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="260" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Bandwidth, throughput and goodput</text>
+  <text x="360.0" y="246" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Goodput is what your app really gets. It is always the smallest.</text>
+  <text x="30" y="80" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="start">Bandwidth</text>
+  <rect x="150" y="60" width="520" height="32" rx="8" fill="#4cc9f0" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="160" y="81" fill="#042033" font-size="12" font-weight="700" text-anchor="start">what the cable could carry</text>
+  <text x="30" y="138" fill="#52b788" font-size="14" font-weight="700" text-anchor="start">Throughput</text>
+  <rect x="150" y="118" width="400" height="32" rx="8" fill="#52b788" stroke="#52b788" stroke-width="2"/>
+  <text x="160" y="139" fill="#042033" font-size="12" font-weight="700" text-anchor="start">what really gets through</text>
+  <text x="30" y="196" fill="#f4a261" font-size="14" font-weight="700" text-anchor="start">Goodput</text>
+  <rect x="150" y="176" width="300" height="32" rx="8" fill="#f4a261" stroke="#f4a261" stroke-width="2"/>
+  <text x="160" y="197" fill="#042033" font-size="12" font-weight="700" text-anchor="start">useful data only (no headers, no resends)</text>
+</svg>

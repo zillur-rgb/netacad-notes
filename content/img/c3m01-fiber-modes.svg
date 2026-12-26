@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Fiber: single-mode vs multimode</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Single-mode = thin core + laser = far. Multimode = wide core + LED/laser = short.</text>
+  <text x="30" y="80" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="start">Single-mode (SMF)</text>
+  <text x="30" y="100" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">very thin core, 1 light path, laser</text>
+  <rect x="260" y="70" width="420" height="40" rx="20" fill="#1f3a57" stroke="#8fa3b8" stroke-width="2"/>
+  <rect x="260" y="84" width="420" height="12" rx="6" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <line x1="270" y1="90" x2="670" y2="90" stroke="#4cc9f0" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="470" y="130" fill="#4cc9f0" font-size="12" font-weight="400" text-anchor="middle">hundreds of kilometres</text>
+  <text x="30" y="190" fill="#f4a261" font-size="15" font-weight="700" text-anchor="start">Multimode (MMF)</text>
+  <text x="30" y="210" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">wider core, many light paths</text>
+  <rect x="260" y="170" width="420" height="60" rx="20" fill="#1f3a57" stroke="#8fa3b8" stroke-width="2"/>
+  <rect x="260" y="178" width="420" height="44" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <path d="M270 200 L330 182 L390 218 L450 182 L510 218 L570 182 L630 218 L670 205" stroke="#f4a261" stroke-width="2" fill="none"/>
+  <path d="M270 200 L360 216 L450 184 L540 216 L630 184 L670 196" stroke="#ffd166" stroke-width="2" fill="none"/>
+  <text x="470" y="252" fill="#f4a261" font-size="12" font-weight="400" text-anchor="middle">up to about 500 metres (light spreads out = dispersion)</text>
+</svg>
