@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="350" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">What the ping results tell you</text>
+  <text x="360.0" y="336" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">A ping can also fail because a firewall blocks it, even if the network is fine.</text>
+  <rect x="30" y="60" width="200" height="48" rx="6" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="130" y="90" fill="#e76f51" font-size="14" font-weight="700" text-anchor="middle">Gateway ✗</text>
+  <line x1="235" y1="84" x2="275" y2="84" stroke="#e76f51" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="285" y="80" fill="#e8eef5" font-size="14" font-weight="700" text-anchor="start">problem in the LOCAL network</text>
+  <text x="285" y="98" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">cable, Wi-Fi, IP settings</text>
+  <rect x="30" y="122" width="200" height="48" rx="6" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="130" y="152" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">Gateway ✓  remote ✗</text>
+  <line x1="235" y1="146" x2="275" y2="146" stroke="#f4a261" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="285" y="142" fill="#e8eef5" font-size="14" font-weight="700" text-anchor="start">problem BEYOND the local network</text>
+  <text x="285" y="160" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">router, ISP, path</text>
+  <rect x="30" y="184" width="200" height="48" rx="6" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="130" y="214" fill="#c77dff" font-size="14" font-weight="700" text-anchor="middle">IP ✓  name ✗</text>
+  <line x1="235" y1="208" x2="275" y2="208" stroke="#c77dff" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="285" y="204" fill="#e8eef5" font-size="14" font-weight="700" text-anchor="start">DNS problem</text>
+  <text x="285" y="222" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">check with nslookup</text>
+  <rect x="30" y="246" width="200" height="48" rx="6" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="130" y="276" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">IP ✓  name ✓  app ✗</text>
+  <line x1="235" y1="270" x2="275" y2="270" stroke="#4cc9f0" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="285" y="266" fill="#e8eef5" font-size="14" font-weight="700" text-anchor="start">problem in the APPLICATION</text>
+  <text x="285" y="284" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">service not running on the server</text>
+</svg>
