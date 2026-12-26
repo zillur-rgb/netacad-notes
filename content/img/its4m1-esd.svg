@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="230" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">ESD: you can't feel the damage</text>
+  <text x="360.0" y="216" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Touch grounded metal first, wear an anti-static wrist strap, hold parts by the edges.</text>
+  <rect x="40" y="60" width="300" height="120" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="190.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🖐️</text>
+  <text x="190.0" y="114" fill="#f4a261" font-size="20" font-weight="700" text-anchor="middle">≈ 3,000 V</text>
+  <text x="190.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">the shock you can</text>
+  <text x="190.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">just about FEEL</text>
+  <rect x="380" y="60" width="300" height="120" rx="10" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="530.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">💾</text>
+  <text x="530.0" y="114" fill="#e76f51" font-size="20" font-weight="700" text-anchor="middle">&lt; 30 V</text>
+  <text x="530.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">already enough to</text>
+  <text x="530.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">DAMAGE a component</text>
+</svg>

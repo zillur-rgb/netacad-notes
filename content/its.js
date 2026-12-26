@@ -109,3 +109,16 @@ window.ITS_ADD("its3m3", "IT Support Course 3", "Module 3: Troubleshooting Commo
   { level: "exam", q: "What does non-repudiation provide?", options: ["Faster networks", "Proof so a person can't deny an action", "Free storage", "Hidden passwords"], answer: 1, why: "Logs, digital signatures and receipts." },
   { level: "exam", q: "Passwords leaked from a shopping site are tried on a company VPN. Which attack?", options: ["Credential stuffing", "Pretexting", "Port scan", "Phreaking"], answer: 0, why: "Reused leaked credentials; defence: never reuse + MFA." }
 ]);
+
+window.ITS_ADD("its4m1", "IT Support Course 4", "Module 1: Troubleshooting Common Hardware Issues", [
+  { level: "easy", q: "What does an anti-static wrist strap protect against?", options: ["Fire", "ESD (static discharge)", "Malware", "Overheating"], answer: 1, why: "It keeps you at the same charge as the PC." },
+  { level: "easy", q: "Which port is analog?", options: ["HDMI", "DisplayPort", "VGA", "USB-C"], answer: 2, why: "HDMI and DisplayPort are digital." },
+  { level: "easy", q: "How do you open Event Viewer quickly?", options: ["Windows + R → eventvwr", "Ctrl + C", "ipconfig /all", "Windows + L"], answer: 0, why: "eventvwr is the Run command." },
+  { level: "tricky", q: "From about how many volts can ESD damage a component?", options: ["Less than 30 V", "3,000 V", "230 V", "Only above 10,000 V"], answer: 0, why: "You only feel about 3,000 V, so damage happens unnoticed." },
+  { level: "tricky", q: "A USB 3.0-to-SATA cable that lets a hard disk work like a flash drive is…", options: ["an adapter", "a converter", "a legacy port", "a driver"], answer: 1, why: "It changes the signal, not just the plug." },
+  { level: "tricky", q: "What speed does USB 2.0 offer?", options: ["12 Mbit/s", "480 Mbit/s", "5 Gbit/s", "20 Gbit/s"], answer: 1, why: "3.0 = 5 Gbit/s, 3.1 = 10, 3.2 = 20." },
+  { level: "interview", q: "A laptop shuts down randomly. Which log entry is a key clue?", options: ["Kernel-Power error in Event Viewer", "A DNS record", "The SSID", "A yellow sticky note"], answer: 0, why: "Kernel-Power = power lost unexpectedly." },
+  { level: "interview", q: "A printer stops working right after a driver update. Quickest fix?", options: ["Buy a new printer", "Roll back the driver in Device Manager", "Reinstall Windows", "Change the IP"], answer: 1, why: "Roll Back returns to the previous working driver." },
+  { level: "exam", q: "A user's app won't install. Which is NOT one of the four requirements to compare?", options: ["Processor architecture", "RAM", "Monitor brand", "Disk space"], answer: 2, why: "Processor architecture, RAM, GPU, disk space." },
+  { level: "exam", q: "In macOS ifconfig output, which field shows the IPv4 address?", options: ["ether", "inet", "inet6", "en0"], answer: 1, why: "inet6 = IPv6, ether = MAC, en0 = the interface." }
+]);

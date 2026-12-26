@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="330" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Where to find device information</text>
+  <text x="360.0" y="316" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Collect host name, CPU, RAM, disk space, OS version and IP/MAC before fixing anything.</text>
+  <text x="150" y="72" fill="#8fa3b8" font-size="13" font-weight="700" text-anchor="middle">Question</text>
+  <text x="380" y="72" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">Windows</text>
+  <text x="590" y="72" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">macOS</text>
+  <rect x="30" y="85" width="240" height="36" rx="10" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="150.0" y="109" fill="#8fa3b8" font-size="12" font-weight="700" text-anchor="middle">Overview of hardware</text>
+  <rect x="280" y="85" width="200" height="36" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="380.0" y="109" fill="#4cc9f0" font-size="12" font-weight="700" text-anchor="middle">System Information</text>
+  <rect x="490" y="85" width="200" height="36" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="590.0" y="109" fill="#c77dff" font-size="12" font-weight="700" text-anchor="middle">About This Mac</text>
+  <rect x="30" y="127" width="240" height="36" rx="10" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="150.0" y="151" fill="#8fa3b8" font-size="12" font-weight="700" text-anchor="middle">Live usage (CPU, RAM)</text>
+  <rect x="280" y="127" width="200" height="36" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="380.0" y="151" fill="#4cc9f0" font-size="12" font-weight="700" text-anchor="middle">Task Manager</text>
+  <rect x="490" y="127" width="200" height="36" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="590.0" y="151" fill="#c77dff" font-size="12" font-weight="700" text-anchor="middle">Activity Monitor</text>
+  <rect x="30" y="169" width="240" height="36" rx="10" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="150.0" y="193" fill="#8fa3b8" font-size="12" font-weight="700" text-anchor="middle">History / logs</text>
+  <rect x="280" y="169" width="200" height="36" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="380.0" y="193" fill="#4cc9f0" font-size="12" font-weight="700" text-anchor="middle">Event Viewer (eventvwr)</text>
+  <rect x="490" y="169" width="200" height="36" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="590.0" y="193" fill="#c77dff" font-size="12" font-weight="700" text-anchor="middle">Console</text>
+  <rect x="30" y="211" width="240" height="36" rx="10" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="150.0" y="235" fill="#8fa3b8" font-size="12" font-weight="700" text-anchor="middle">IP and MAC</text>
+  <rect x="280" y="211" width="200" height="36" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="380.0" y="235" fill="#4cc9f0" font-size="12" font-weight="700" text-anchor="middle">ipconfig /all</text>
+  <rect x="490" y="211" width="200" height="36" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="590.0" y="235" fill="#c77dff" font-size="12" font-weight="700" text-anchor="middle">ifconfig (en0, inet, ether)</text>
+  <rect x="30" y="253" width="240" height="36" rx="10" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="150.0" y="277" fill="#8fa3b8" font-size="12" font-weight="700" text-anchor="middle">Settings, name, storage</text>
+  <rect x="280" y="253" width="200" height="36" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="380.0" y="277" fill="#4cc9f0" font-size="12" font-weight="700" text-anchor="middle">Settings</text>
+  <rect x="490" y="253" width="200" height="36" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="590.0" y="277" fill="#c77dff" font-size="12" font-weight="700" text-anchor="middle">System Settings</text>
+</svg>

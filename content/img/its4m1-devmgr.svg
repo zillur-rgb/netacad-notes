@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="220" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Device Manager: what the icons mean</text>
+  <text x="360.0" y="206" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Double-click a device to open its properties and the Driver tab.</text>
+  <rect x="30" y="60" width="200" height="100" rx="10" fill="#0d1b2a" stroke="#ffd166" stroke-width="2"/>
+  <text x="130.0" y="84" fill="#ffd166" font-size="14" font-weight="700" text-anchor="middle">⚠ Yellow warning</text>
+  <text x="130.0" y="102" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">driver problem:</text>
+  <text x="130.0" y="119" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">update or reinstall</text>
+  <rect x="260" y="60" width="200" height="100" rx="10" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="360.0" y="84" fill="#e76f51" font-size="14" font-weight="700" text-anchor="middle">✕ Red X / down arrow</text>
+  <text x="360.0" y="102" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">device disabled</text>
+  <text x="360.0" y="119" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">or failed</text>
+  <rect x="490" y="60" width="200" height="100" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="590.0" y="84" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">Driver actions</text>
+  <text x="590.0" y="102" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Update, Roll Back,</text>
+  <text x="590.0" y="119" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Uninstall, Disable</text>
+</svg>

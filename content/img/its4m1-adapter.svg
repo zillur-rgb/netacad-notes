@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="220" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Adapter vs converter</text>
+  <text x="360.0" y="206" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Both join two technologies, but only a converter changes the signal.</text>
+  <rect x="40" y="60" width="300" height="110" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="190.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🔌</text>
+  <text x="190.0" y="114" fill="#4cc9f0" font-size="18" font-weight="700" text-anchor="middle">Adapter</text>
+  <text x="190.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">changes the PLUG</text>
+  <text x="190.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">e.g. DVI → HDMI</text>
+  <rect x="380" y="60" width="300" height="110" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="530.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🔄</text>
+  <text x="530.0" y="114" fill="#f4a261" font-size="18" font-weight="700" text-anchor="middle">Converter</text>
+  <text x="530.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">changes the SIGNAL</text>
+  <text x="530.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">e.g. USB 3.0 → SATA disk</text>
+</svg>
