@@ -83,3 +83,16 @@ window.ITS_ADD("its3m1", "IT Support Course 3", "Module 1: Troubleshooting Commo
   { level: "exam", q: "Which protocol is used to map Windows file shares like \\\\server\\share?", options: ["SMTP", "SMB", "SNMP", "SSH"], answer: 1, why: "Server Message Block." },
   { level: "exam", q: "An external disk doesn't appear in File Explorer. Which tool shows whether Windows sees it at all?", options: ["Task Manager", "Disk Management", "Event Viewer", "Group Policy"], answer: 1, why: "It shows unformatted or offline drives too." }
 ]);
+
+window.ITS_ADD("its3m2", "IT Support Course 3", "Module 2: Troubleshooting Common Network Connectivity Issues", [
+  { level: "easy", q: "A laptop shows 169.254.x.x. What does it mean?", options: ["It has internet", "No DHCP server answered (APIPA)", "It is an IPv6 address", "DNS is fine"], answer: 1, why: "Local only, no internet." },
+  { level: "easy", q: "Which network type is a phone with a Bluetooth headset?", options: ["LAN", "WAN", "PAN", "MAN"], answer: 2, why: "Personal area network." },
+  { level: "easy", q: "Which command checks whether DNS resolves a name?", options: ["ping 127.0.0.1", "nslookup", "route print", "ipconfig /release"], answer: 1, why: "Test A (IPv4) and AAAA (IPv6) records." },
+  { level: "tricky", q: "A PC can ping its neighbour but no websites by IP. Prime suspect?", options: ["DNS", "Default gateway", "Printer driver", "SSID"], answer: 1, why: "Without a gateway, traffic stays local." },
+  { level: "tricky", q: "Websites work by IP address but not by name. Which layer is the problem?", options: ["Link", "IP address", "DNS", "Cable"], answer: 2, why: "IPs work, so only name resolution fails." },
+  { level: "tricky", q: "An IPv6 address starts with fe80. It is…", options: ["a global unicast address", "a link-local address", "a broadcast", "a private IPv4"], answer: 1, why: "LLAs work only on the local link." },
+  { level: "interview", q: "A PC has no link light. What do you do first?", options: ["Change DNS", "Try another port and cable", "Edit the firewall", "Reinstall Windows"], answer: 1, why: "Physical first: link, port, cable." },
+  { level: "interview", q: "Teams works at home but not in the office. The firewall shows Teams allowed only on 'Private'. Likely fix?", options: ["Allow it on the office network profile too", "Disable the firewall", "Change the SSID", "Use APIPA"], answer: 0, why: "Exceptions apply per network profile." },
+  { level: "exam", q: "In stateless DHCPv6, what does the DHCPv6 server give the client?", options: ["The IPv6 address", "Only DNS server and domain name", "A MAC address", "Nothing"], answer: 1, why: "The address comes from SLAAC." },
+  { level: "exam", q: "Which iproute2 command replaces netstat for sockets on Linux?", options: ["ip addr", "ss", "ifconfig", "dig"], answer: 1, why: "ip addr replaces ifconfig; ss replaces netstat." }
+]);

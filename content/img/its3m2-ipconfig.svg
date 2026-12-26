@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="350" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">What ipconfig tells you</text>
+  <text x="360.0" y="336" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Fix the cause, then ipconfig /release and ipconfig /renew.</text>
+  <text x="40" y="70" fill="#8fa3b8" font-size="12" font-weight="700" text-anchor="start">You see…</text>
+  <text x="290" y="70" fill="#8fa3b8" font-size="12" font-weight="700" text-anchor="start">It means…</text>
+  <text x="520" y="70" fill="#8fa3b8" font-size="12" font-weight="700" text-anchor="start">Fix</text>
+  <rect x="30" y="82" width="240" height="38" rx="5" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="42" y="106" fill="#e76f51" font-size="13" font-weight="700" text-anchor="start">169.254.x.x (APIPA)</text>
+  <text x="290" y="106" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">no DHCP server answered</text>
+  <text x="520" y="106" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">cable/Wi-Fi, DHCP server</text>
+  <rect x="30" y="128" width="240" height="38" rx="5" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="42" y="152" fill="#f4a261" font-size="13" font-weight="700" text-anchor="start">"duplicate IP address"</text>
+  <text x="290" y="152" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">two devices, same address</text>
+  <text x="520" y="152" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">fix static IP / DHCP scope</text>
+  <rect x="30" y="174" width="240" height="38" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="42" y="198" fill="#c77dff" font-size="13" font-weight="700" text-anchor="start">gateway empty or wrong</text>
+  <text x="290" y="198" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">only local traffic works</text>
+  <text x="520" y="198" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">set the right gateway</text>
+  <rect x="30" y="220" width="240" height="38" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="42" y="244" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="start">wrong subnet mask</text>
+  <text x="290" y="244" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">local vs remote decided wrongly</text>
+  <text x="520" y="244" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">correct the mask</text>
+  <rect x="30" y="266" width="240" height="38" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="42" y="290" fill="#52b788" font-size="13" font-weight="700" text-anchor="start">DNS server empty / wrong</text>
+  <text x="290" y="290" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">IPs work, names don't</text>
+  <text x="520" y="290" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">set the right DNS server</text>
+</svg>
