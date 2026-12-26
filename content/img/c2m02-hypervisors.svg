@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="330" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Type 1 vs Type 2 hypervisor</text>
+  <text x="360.0" y="316" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Type 2 needs a host with enough RAM, CPU and disk for all its VMs.</text>
+  <text x="170" y="62" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">Type 1: bare metal</text>
+  <rect x="30" y="80" width="280" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="170" y="105" fill="#4cc9f0" font-size="13" font-weight="400" text-anchor="middle">VM · VM · VM</text>
+  <rect x="30" y="128" width="280" height="40" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="170" y="153" fill="#c77dff" font-size="13" font-weight="400" text-anchor="middle">Hypervisor</text>
+  <rect x="30" y="176" width="280" height="40" rx="5" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="170" y="201" fill="#8fa3b8" font-size="13" font-weight="400" text-anchor="middle">Hardware</text>
+  <text x="550" y="62" fill="#52b788" font-size="15" font-weight="700" text-anchor="middle">Type 2: hosted</text>
+  <rect x="410" y="80" width="280" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="550" y="105" fill="#4cc9f0" font-size="13" font-weight="400" text-anchor="middle">VM · VM · VM</text>
+  <rect x="410" y="128" width="280" height="40" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="550" y="153" fill="#c77dff" font-size="13" font-weight="400" text-anchor="middle">Hypervisor (an app)</text>
+  <rect x="410" y="176" width="280" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="550" y="201" fill="#52b788" font-size="13" font-weight="400" text-anchor="middle">Host OS (Windows, macOS, Linux)</text>
+  <rect x="410" y="224" width="280" height="40" rx="5" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="550" y="249" fill="#8fa3b8" font-size="13" font-weight="400" text-anchor="middle">Hardware</text>
+  <text x="170" y="250" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">data centres, enterprise servers</text>
+  <text x="550" y="290" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">your laptop: VirtualBox, VMware Workstation</text>
+</svg>
