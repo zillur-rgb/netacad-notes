@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="340" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">What a router does with every packet</text>
+  <text x="360.0" y="326" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">The packet (IP addresses) stays the same. The frame (MAC addresses) is new on every link.</text>
+  <rect x="20" y="70" width="125" height="125" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <circle cx="82" cy="70" r="14" fill="#13283e" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="82" y="75" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">1</text>
+  <text x="82" y="112" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">Frame</text>
+  <text x="82" y="131" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">arrives</text>
+  <text x="82" y="165" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">on G0/0/0</text>
+  <line x1="147" y1="132" x2="158" y2="132" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="160" y="70" width="125" height="125" rx="10" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="222" cy="70" r="14" fill="#13283e" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="222" y="75" fill="#8fa3b8" font-size="13" font-weight="700" text-anchor="middle">2</text>
+  <text x="222" y="112" fill="#8fa3b8" font-size="14" font-weight="700" text-anchor="middle">Remove</text>
+  <text x="222" y="131" fill="#8fa3b8" font-size="14" font-weight="700" text-anchor="middle">the frame</text>
+  <text x="222" y="165" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">drop Layer 2</text>
+  <line x1="287" y1="132" x2="298" y2="132" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="300" y="70" width="125" height="125" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <circle cx="362" cy="70" r="14" fill="#13283e" stroke="#52b788" stroke-width="2"/>
+  <text x="362" y="75" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">3</text>
+  <text x="362" y="112" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">Read the</text>
+  <text x="362" y="131" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">destination IP</text>
+  <text x="362" y="165" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">e.g. 10.1.1.10</text>
+  <line x1="427" y1="132" x2="438" y2="132" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="440" y="70" width="125" height="125" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <circle cx="502" cy="70" r="14" fill="#13283e" stroke="#f4a261" stroke-width="2"/>
+  <text x="502" y="75" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">4</text>
+  <text x="502" y="112" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">Look in the</text>
+  <text x="502" y="131" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">routing table</text>
+  <text x="502" y="165" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">best match</text>
+  <line x1="567" y1="132" x2="578" y2="132" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="580" y="70" width="125" height="125" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <circle cx="642" cy="70" r="14" fill="#13283e" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="642" y="75" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">5</text>
+  <text x="642" y="112" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">Build new</text>
+  <text x="642" y="131" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">frame, send</text>
+  <text x="642" y="165" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">out of G0/0/1</text>
+  <rect x="110" y="225" width="500" height="70" rx="10" fill="#0d1b2a" stroke="#1f3a57" stroke-width="2"/>
+  <text x="360" y="250" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">Packet:  from 192.168.10.10  to 10.1.1.10</text>
+  <text x="360" y="275" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">unchanged from start to end (only the TTL counts down)</text>
+</svg>
