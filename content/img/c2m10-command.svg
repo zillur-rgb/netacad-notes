@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="250" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Anatomy of a command</text>
+  <text x="360.0" y="236" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Keyword = fixed word you type exactly. Argument = your own value.</text>
+  <rect x="140" y="70" width="120" height="46" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="200.0" y="99" fill="#4cc9f0" font-size="17" font-weight="700" text-anchor="middle">ping</text>
+  <text x="200.0" y="138" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">command</text>
+  <rect x="270" y="70" width="220" height="46" rx="5" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="380.0" y="99" fill="#f4a261" font-size="17" font-weight="700" text-anchor="middle">192.168.10.5</text>
+  <text x="380.0" y="138" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">argument (your value)</text>
+  <text x="40" y="190" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">e.g.</text>
+  <rect x="80" y="168" width="90" height="32" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="125.0" y="189" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">show</text>
+  <rect x="178" y="168" width="60" height="32" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="208.0" y="189" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">ip</text>
+  <rect x="246" y="168" width="130" height="32" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="311.0" y="189" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">protocols</text>
+  <text x="394" y="189" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">← all fixed words</text>
+</svg>
