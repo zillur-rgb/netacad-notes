@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">IPv4 vs IPv6: how the addresses look</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">IPv6 has so many addresses that every device on Earth can have many of its own.</text>
+  <text x="30" y="75" fill="#f4a261" font-size="16" font-weight="700" text-anchor="start">IPv4</text>
+  <text x="30" y="95" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">32 bits</text>
+  <rect x="120" y="58" width="75" height="40" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="157" y="84" fill="#f4a261" font-size="16" font-weight="700" text-anchor="middle">192</text>
+  <text x="202" y="84" fill="#8fa3b8" font-size="18" font-weight="400" text-anchor="middle">.</text>
+  <rect x="210" y="58" width="75" height="40" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="247" y="84" fill="#f4a261" font-size="16" font-weight="700" text-anchor="middle">168</text>
+  <text x="292" y="84" fill="#8fa3b8" font-size="18" font-weight="400" text-anchor="middle">.</text>
+  <rect x="300" y="58" width="75" height="40" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="337" y="84" fill="#f4a261" font-size="16" font-weight="700" text-anchor="middle">10</text>
+  <text x="382" y="84" fill="#8fa3b8" font-size="18" font-weight="400" text-anchor="middle">.</text>
+  <rect x="390" y="58" width="75" height="40" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="427" y="84" fill="#f4a261" font-size="16" font-weight="700" text-anchor="middle">11</text>
+  <text x="500" y="75" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">4 numbers (octets)</text>
+  <text x="500" y="92" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">8 bits each, decimal</text>
+  <text x="500" y="109" fill="#f4a261" font-size="12" font-weight="400" text-anchor="start">≈ 4.3 billion addresses</text>
+  <text x="30" y="170" fill="#4cc9f0" font-size="16" font-weight="700" text-anchor="start">IPv6</text>
+  <text x="30" y="190" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">128 bits</text>
+  <rect x="100" y="152" width="66" height="40" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="133" y="178" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">2001</text>
+  <text x="171" y="178" fill="#8fa3b8" font-size="18" font-weight="400" text-anchor="middle">:</text>
+  <rect x="176" y="152" width="66" height="40" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="209" y="178" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">0db8</text>
+  <text x="247" y="178" fill="#8fa3b8" font-size="18" font-weight="400" text-anchor="middle">:</text>
+  <rect x="252" y="152" width="66" height="40" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="285" y="178" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">acad</text>
+  <text x="323" y="178" fill="#8fa3b8" font-size="18" font-weight="400" text-anchor="middle">:</text>
+  <rect x="328" y="152" width="66" height="40" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="361" y="178" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">0001</text>
+  <text x="399" y="178" fill="#8fa3b8" font-size="18" font-weight="400" text-anchor="middle">:</text>
+  <rect x="404" y="152" width="66" height="40" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="437" y="178" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">0000</text>
+  <text x="475" y="178" fill="#8fa3b8" font-size="18" font-weight="400" text-anchor="middle">:</text>
+  <rect x="480" y="152" width="66" height="40" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="513" y="178" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">0000</text>
+  <text x="551" y="178" fill="#8fa3b8" font-size="18" font-weight="400" text-anchor="middle">:</text>
+  <rect x="556" y="152" width="66" height="40" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="589" y="178" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">0000</text>
+  <text x="627" y="178" fill="#8fa3b8" font-size="18" font-weight="400" text-anchor="middle">:</text>
+  <rect x="632" y="152" width="66" height="40" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="665" y="178" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">0001</text>
+  <text x="360" y="222" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">8 groups (hextets) × 16 bits, written in hexadecimal (0–9, a–f), separated by colons</text>
+  <text x="360" y="245" fill="#4cc9f0" font-size="12" font-weight="400" text-anchor="middle">≈ 340 undecillion addresses (a number with 39 digits)</text>
+</svg>

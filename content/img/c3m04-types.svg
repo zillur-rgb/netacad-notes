@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="330" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">The main kinds of IPv6 address</text>
+  <text x="360.0" y="316" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Look at the beginning of the address to know what kind it is.</text>
+  <rect x="20" y="52" width="680" height="42" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="40" y="79" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="start">2001:…  2xxx / 3xxx</text>
+  <text x="260" y="71" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="start">Global unicast (GUA)</text>
+  <text x="260" y="87" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">public, works on the internet</text>
+  <text x="680" y="79" fill="#4cc9f0" font-size="13" font-weight="400" text-anchor="end">2000::/3</text>
+  <rect x="20" y="102" width="680" height="42" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="40" y="129" fill="#52b788" font-size="15" font-weight="700" text-anchor="start">fe80:…</text>
+  <text x="260" y="121" fill="#52b788" font-size="14" font-weight="700" text-anchor="start">Link-local (LLA)</text>
+  <text x="260" y="137" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">only on this one link, never routed</text>
+  <text x="680" y="129" fill="#52b788" font-size="13" font-weight="400" text-anchor="end">fe80::/10</text>
+  <rect x="20" y="152" width="680" height="42" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="40" y="179" fill="#f4a261" font-size="15" font-weight="700" text-anchor="start">fc…  fd…</text>
+  <text x="260" y="171" fill="#f4a261" font-size="14" font-weight="700" text-anchor="start">Unique local (ULA)</text>
+  <text x="260" y="187" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">private, like 192.168.x.x in IPv4</text>
+  <text x="680" y="179" fill="#f4a261" font-size="13" font-weight="400" text-anchor="end">fc00::/7</text>
+  <rect x="20" y="202" width="680" height="42" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="40" y="229" fill="#c77dff" font-size="15" font-weight="700" text-anchor="start">ff…</text>
+  <text x="260" y="221" fill="#c77dff" font-size="14" font-weight="700" text-anchor="start">Multicast</text>
+  <text x="260" y="237" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">to a group of devices</text>
+  <text x="680" y="229" fill="#c77dff" font-size="13" font-weight="400" text-anchor="end">ff00::/8</text>
+  <rect x="20" y="252" width="680" height="42" rx="10" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="40" y="279" fill="#8fa3b8" font-size="15" font-weight="700" text-anchor="start">::1</text>
+  <text x="260" y="271" fill="#8fa3b8" font-size="14" font-weight="700" text-anchor="start">Loopback</text>
+  <text x="260" y="287" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">the device itself (like 127.0.0.1)</text>
+  <text x="680" y="279" fill="#8fa3b8" font-size="13" font-weight="400" text-anchor="end">::1/128</text>
+</svg>

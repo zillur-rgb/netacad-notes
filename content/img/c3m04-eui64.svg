@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="330" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">EUI-64: making a 64-bit interface ID from the MAC address</text>
+  <text x="360.0" y="316" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Windows often uses a random number instead, for privacy.</text>
+  <text x="30" y="80" fill="#8fa3b8" font-size="13" font-weight="400" text-anchor="start">MAC address (48 bits)</text>
+  <rect x="230" y="60" width="58" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="259" y="83" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">00</text>
+  <rect x="300" y="60" width="58" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="329" y="83" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">1a</text>
+  <rect x="370" y="60" width="58" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="399" y="83" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">2b</text>
+  <rect x="480" y="60" width="58" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="509" y="83" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">3c</text>
+  <rect x="550" y="60" width="58" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="579" y="83" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">4d</text>
+  <rect x="620" y="60" width="58" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="649" y="83" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">5e</text>
+  <text x="30" y="150" fill="#f4a261" font-size="13" font-weight="700" text-anchor="start">① split in half, insert ff:fe</text>
+  <text x="30" y="220" fill="#52b788" font-size="13" font-weight="700" text-anchor="start">② flip the 7th bit of the first byte</text>
+  <text x="30" y="238" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">00 = 0000 0000  →  0000 0010 = 02</text>
+  <rect x="120" y="168" width="52" height="34" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="146" y="191" fill="#52b788" font-size="15" font-weight="700" text-anchor="middle">02</text>
+  <rect x="182" y="168" width="52" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="208" y="191" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">1a</text>
+  <rect x="244" y="168" width="52" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="270" y="191" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">2b</text>
+  <rect x="306" y="168" width="52" height="34" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="332" y="191" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">ff</text>
+  <rect x="368" y="168" width="52" height="34" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="394" y="191" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">fe</text>
+  <rect x="430" y="168" width="52" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="456" y="191" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">3c</text>
+  <rect x="492" y="168" width="52" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="518" y="191" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">4d</text>
+  <rect x="554" y="168" width="52" height="34" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="580" y="191" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">5e</text>
+  <text x="360" y="280" fill="#e8eef5" font-size="17" font-weight="700" text-anchor="middle">Interface ID:  021a:2bff:fe3c:4d5e</text>
+</svg>

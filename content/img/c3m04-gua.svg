@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="270" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">The three parts of a global unicast address</text>
+  <text x="360.0" y="256" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">A /64 network: the first 64 bits name the network, the last 64 bits name the device.</text>
+  <rect x="30" y="70" width="300" height="60" rx="10" fill="#123247" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="180" y="98" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">Global routing prefix</text>
+  <text x="180" y="116" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">2001:db8:acad</text>
+  <rect x="330" y="70" width="110" height="60" rx="10" fill="#3a2a17" stroke="#f4a261" stroke-width="2"/>
+  <text x="385" y="98" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">Subnet ID</text>
+  <text x="385" y="116" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">0001</text>
+  <rect x="440" y="70" width="250" height="60" rx="10" fill="#1d3b2b" stroke="#52b788" stroke-width="2"/>
+  <text x="565" y="98" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">Interface ID</text>
+  <text x="565" y="116" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">0000:0000:0000:0010</text>
+  <text x="180" y="155" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">from your provider (ISP) · 48 bits</text>
+  <text x="385" y="155" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">you choose · 16 bits</text>
+  <text x="565" y="155" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">the device (host) · 64 bits</text>
+  <path d="M30 180 v10 h410 v-10" stroke="#4cc9f0" stroke-width="2" fill="none"/>
+  <text x="235" y="210" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">64 bits = the network (prefix /64)</text>
+  <path d="M440 180 v10 h250 v-10" stroke="#52b788" stroke-width="2" fill="none"/>
+  <text x="565" y="210" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">64 bits = the host</text>
+</svg>
