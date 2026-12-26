@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="250" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">FTP uses two connections</text>
+  <text x="360.0" y="236" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Control: commands like list, delete, rename. Data: the actual file.</text>
+  <circle cx="100" cy="130" r="26" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="100" y="138" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="100" y="174" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">FTP client</text>
+  <circle cx="600" cy="130" r="26" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="600" y="138" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🗄️</text>
+  <text x="600" y="174" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">FTP server</text>
+  <line x1="130" y1="112" x2="570" y2="112" stroke="#c77dff" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <text x="350.0" y="104.0" fill="#c77dff" font-size="12" font-weight="400" text-anchor="middle">control connection → TCP port 21</text>
+  <line x1="130" y1="150" x2="570" y2="150" stroke="#52b788" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <text x="350.0" y="172.0" fill="#52b788" font-size="12" font-weight="400" text-anchor="middle">data connection (the file)</text>
+</svg>
