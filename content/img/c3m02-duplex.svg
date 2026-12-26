@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="280" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Half-duplex vs full-duplex</text>
+  <text x="360.0" y="266" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Both ends of a link must use the same mode, or you get a duplex mismatch (slow, many errors).</text>
+  <text x="40" y="80" fill="#f4a261" font-size="15" font-weight="700" text-anchor="start">Half-duplex</text>
+  <text x="40" y="100" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">like a walkie-talkie:</text>
+  <text x="40" y="116" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">one talks, the other waits</text>
+  <circle cx="290" cy="95" r="22" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="290" y="103" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="290" y="135" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle"></text>
+  <circle cx="620" cy="95" r="22" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="620" y="103" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">📻</text>
+  <text x="620" y="135" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle"></text>
+  <line x1="320" y1="88" x2="590" y2="88" stroke="#f4a261" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="455.0" y="82.0" fill="#f4a261" font-size="12" font-weight="400" text-anchor="middle">now A sends…</text>
+  <line x1="590" y1="108" x2="320" y2="108" stroke="#1f3a57" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#ah)"/>
+  <text x="455" y="128" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">…B must wait</text>
+  <text x="40" y="200" fill="#52b788" font-size="15" font-weight="700" text-anchor="start">Full-duplex</text>
+  <text x="40" y="220" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">like a phone call:</text>
+  <text x="40" y="236" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">both talk at the same time</text>
+  <circle cx="290" cy="215" r="22" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <text x="290" y="223" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="290" y="255" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle"></text>
+  <circle cx="620" cy="215" r="22" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <text x="620" y="223" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🔀</text>
+  <text x="620" y="255" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle"></text>
+  <line x1="320" y1="205" x2="590" y2="205" stroke="#52b788" stroke-width="3" marker-end="url(#ah)"/>
+  <line x1="590" y1="228" x2="320" y2="228" stroke="#52b788" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="455" y="252" fill="#52b788" font-size="12" font-weight="400" text-anchor="middle">PC ↔ switch today</text>
+</svg>
