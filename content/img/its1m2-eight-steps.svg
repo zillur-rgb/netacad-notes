@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="380" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">The 8-step troubleshooting process</text>
+  <text x="360.0" y="366" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Before repairs like replacing a disk or reinstalling: BACK UP THE DATA first.</text>
+  <rect x="25" y="65" width="155" height="90" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="102.5" y="89" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">1. Define</text>
+  <text x="102.5" y="107" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">the problem</text>
+  <line x1="182" y1="110" x2="195" y2="110" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="197" y="65" width="155" height="90" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="274.5" y="89" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">2. Gather</text>
+  <text x="274.5" y="107" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">information</text>
+  <line x1="354" y1="110" x2="367" y2="110" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="369" y="65" width="155" height="90" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="446.5" y="89" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">3. Probable</text>
+  <text x="446.5" y="107" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">cause</text>
+  <line x1="526" y1="110" x2="539" y2="110" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="541" y="65" width="155" height="90" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="618.5" y="89" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">4. Plan</text>
+  <text x="618.5" y="107" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">+ backup plan</text>
+  <rect x="25" y="195" width="155" height="90" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="102.5" y="219" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">5. Change</text>
+  <text x="102.5" y="237" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">ONE thing at a time</text>
+  <line x1="182" y1="240" x2="195" y2="240" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="197" y="195" width="155" height="90" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="274.5" y="219" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">6. Observe</text>
+  <text x="274.5" y="237" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">the result</text>
+  <line x1="354" y1="240" x2="367" y2="240" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="369" y="195" width="155" height="90" rx="10" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="446.5" y="219" fill="#e76f51" font-size="14" font-weight="700" text-anchor="middle">7. Not fixed?</text>
+  <text x="446.5" y="237" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">repeat</text>
+  <line x1="526" y1="240" x2="539" y2="240" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="541" y="195" width="155" height="90" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="618.5" y="219" fill="#c77dff" font-size="14" font-weight="700" text-anchor="middle">8. Document</text>
+  <text x="618.5" y="237" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">issue, steps, fix</text>
+  <path d="M 618 155 L 618 172 L 102 172 L 102 193" stroke="#8fa3b8" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+  <path d="M 446 285 L 446 312 L 13 312 L 13 110 L 22 110" stroke="#e76f51" stroke-width="2" fill="none" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+  <text x="360" y="330" fill="#e76f51" font-size="12" font-weight="400" text-anchor="middle">step 7 → back to step 1 with what you learned</text>
+</svg>

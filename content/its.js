@@ -18,3 +18,16 @@ window.ITS_ADD("its1m1", "IT Support Course 1", "Module 1: Customer Service in I
   { level: "exam", q: "Which ticketing feature lets users solve simple problems themselves?", options: ["Reporting", "Knowledge base", "Escalation", "Dashboard"], answer: 1, why: "Self-service articles reduce tickets." },
   { level: "exam", q: "What is the main role of AI in a ticketing system?", options: ["Replace technicians", "Automate routine tasks like sorting and draft replies", "Delete old tickets", "Set SLAs"], answer: 1, why: "AI supports people; humans handle harder problems." }
 ]);
+
+window.ITS_ADD("its1m2", "IT Support Course 1", "Module 2: Processes and Tools for Troubleshooting", [
+  { level: "easy", q: "What is step 1 of the troubleshooting process?", options: ["Document", "Define the problem", "Make changes", "Reinstall the OS"], answer: 1, why: "First understand exactly what is wrong." },
+  { level: "easy", q: "What must you do before replacing a hard drive?", options: ["Update drivers", "Back up the data", "Call the vendor", "Reset the router"], answer: 1, why: "Protect the data first." },
+  { level: "easy", q: "Which two features does remote access software mainly offer?", options: ["Printing and scanning", "Screen sharing and file transfer", "Antivirus and firewall", "Email and chat"], answer: 1, why: "You see the screen and can move files." },
+  { level: "tricky", q: "Why make only one change at a time?", options: ["It is faster", "So you know which change fixed it", "Users prefer it", "SLAs require it"], answer: 1, why: "Several changes at once hide the real fix." },
+  { level: "tricky", q: "Which probable causes do you test first?", options: ["The most complex", "The obvious and easy ones", "Hardware only", "Whatever the user suggests"], answer: 1, why: "Quick, likely causes first saves time." },
+  { level: "tricky", q: "Only one laptop can't join the Wi-Fi; phones and PCs in the same room work. Most likely?", options: ["The ISP is down", "The access point is broken", "Something on that laptop (driver, settings)", "DNS for the whole school"], answer: 2, why: "Other devices prove the network works." },
+  { level: "interview", q: "Which search query is best?", options: ["computer broken", "Outlook error 0x800CCC0E after update Windows 11", "email problem help", "fix it"], answer: 1, why: "Exact app, error code and context." },
+  { level: "interview", q: "An AI tool gives you a fix. What do you do?", options: ["Apply it immediately on all PCs", "Check and verify it before using it", "Ignore all AI answers", "Send it to the user"], answer: 1, why: "AI can be wrong; verify." },
+  { level: "exam", q: "A user's emails don't sync. Which settings belong to the email server configuration?", options: ["DHCP and DNS", "IMAP, POP and SMTP", "HTTP and FTP", "SSH and Telnet"], answer: 1, why: "IMAP/POP fetch mail, SMTP sends." },
+  { level: "exam", q: "An installer from a third-party website says 'Corrupt Installation File'. Best fix?", options: ["Disable antivirus and retry", "Download it from the official source", "Rename the file", "Reinstall Windows"], answer: 1, why: "Official sources are safer and less likely to be corrupt." }
+]);
