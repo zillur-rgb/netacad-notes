@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="230" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Port number ranges (0–65535)</text>
+  <text x="360.0" y="216" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Servers listen on well-known ports; clients pick a dynamic port for their side.</text>
+  <rect x="30" y="70" width="164" height="90" rx="6" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="112.0" y="98" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">Well-known</text>
+  <text x="112.0" y="120" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">0 – 1023</text>
+  <text x="112.0" y="144" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">HTTP 80, HTTPS 443</text>
+  <rect x="200" y="70" width="264" height="90" rx="6" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="332.0" y="98" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">Registered</text>
+  <text x="332.0" y="120" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">1024 – 49151</text>
+  <text x="332.0" y="144" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">apps, e.g. 3389 RDP</text>
+  <rect x="470" y="70" width="214" height="90" rx="6" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="577.0" y="98" fill="#c77dff" font-size="14" font-weight="700" text-anchor="middle">Dynamic / private</text>
+  <text x="577.0" y="120" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">49152 – 65535</text>
+  <text x="577.0" y="144" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">client source ports</text>
+</svg>

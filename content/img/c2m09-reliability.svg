@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="350" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Sequence numbers, ACKs and the window</text>
+  <text x="360.0" y="336" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">ACK = the NEXT byte I expect. Missing data is resent; the window says how much may be sent before waiting.</text>
+  <circle cx="100" cy="80" r="26" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="100" y="88" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="100" y="124" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">Sender</text>
+  <circle cx="620" cy="80" r="26" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <text x="620" y="88" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🗄️</text>
+  <text x="620" y="124" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">Receiver</text>
+  <text x="360" y="70" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">window size = 3 segments</text>
+  <line x1="130" y1="135" x2="590" y2="135" stroke="#4cc9f0" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="250" y="129" fill="#4cc9f0" font-size="12" font-weight="400" text-anchor="start">SEQ 1</text>
+  <line x1="130" y1="169" x2="590" y2="169" stroke="#4cc9f0" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="250" y="163" fill="#4cc9f0" font-size="12" font-weight="400" text-anchor="start">SEQ 2</text>
+  <line x1="130" y1="203" x2="420" y2="203" stroke="#e76f51" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+  <text x="250" y="197" fill="#e76f51" font-size="12" font-weight="400" text-anchor="start">SEQ 3</text>
+  <text x="440" y="208" fill="#e76f51" font-size="13" font-weight="700" text-anchor="start">✗ lost</text>
+  <line x1="590" y1="255" x2="130" y2="255" stroke="#52b788" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="360.0" y="247.0" fill="#52b788" font-size="12" font-weight="400" text-anchor="middle">ACK 3: "I expect segment 3 next"</text>
+  <line x1="130" y1="295" x2="590" y2="295" stroke="#f4a261" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="360.0" y="287.0" fill="#f4a261" font-size="12" font-weight="400" text-anchor="middle">resend SEQ 3</text>
+</svg>
