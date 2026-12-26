@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Static vs dynamic addressing</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Rule of thumb: things others must FIND (server, printer, router) get static addresses.</text>
+  <rect x="20" y="60" width="330" height="190" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="185.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">✍️</text>
+  <text x="185.0" y="114" fill="#f4a261" font-size="16" font-weight="700" text-anchor="middle">Static (by hand)</text>
+  <text x="185.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">admin types IP, mask, gateway</text>
+  <text x="185.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">same address forever</text>
+  <text x="185.0" y="166" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">for servers, printers, routers</text>
+  <text x="185.0" y="183" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">slow, typos possible,</text>
+  <text x="185.0" y="200" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">needs an address list</text>
+  <rect x="370" y="60" width="330" height="190" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="535.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🔄</text>
+  <text x="535.0" y="114" fill="#52b788" font-size="16" font-weight="700" text-anchor="middle">Dynamic (DHCP)</text>
+  <text x="535.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">device gets settings automatically</text>
+  <text x="535.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">address is leased for a time</text>
+  <text x="535.0" y="166" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">for laptops, phones, guests</text>
+  <text x="535.0" y="183" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">fast, no typos,</text>
+  <text x="535.0" y="200" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">addresses are reused</text>
+</svg>
