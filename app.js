@@ -63,7 +63,7 @@
   function indentOf(line) { return line.match(/^\s*/)[0].length; }
   function isListItem(line) { return /^\s*(?:-|\d+\.) /.test(line); }
   function isBlockStart(line) {
-    return line.startsWith("### ") || line.startsWith("|") || isListItem(line) || line.startsWith("> ");
+    return line.startsWith("### ") || line.startsWith("|") || isListItem(line) || line.startsWith("> ") || line.startsWith("??? ") || line.startsWith("![");
   }
 
   function parseList(lines, i, indent) {
@@ -116,7 +116,31 @@
         i = r.next;
         continue;
       }
-      if (line.startsWith("> ")) { out.push(el("blockquote", {}, inline(line.slice(2)))); i++; continue; }
+      // Picture: ![caption](img/file.svg)
+      const img = line.match(/^!\[([^\]]*)\]\(([^)]+)\)\s*$/);
+      if (img) {
+        out.push(el("figure", { class: "diagram" }, [
+          el("img", { src: "content/" + img[2], alt: img[1], loading: "lazy" }),
+          el("figcaption", { text: img[1] })
+        ]));
+        i++; continue;
+      }
+      // Self-check: ??? question :: answer  (tap to show the answer)
+      if (line.startsWith("??? ")) {
+        const [q, a] = line.slice(4).split(" :: ");
+        out.push(el("details", { class: "selfcheck" }, [
+          el("summary", {}, [document.createTextNode("❓ "), ...inline(q)]),
+          el("div", { class: "answer" }, inline(a || ""))
+        ]));
+        i++; continue;
+      }
+      // Callout box: > 💡 tip, > ⚠️ common mistake, > 🎯 exam fact, > 🧠 idea
+      if (line.startsWith("> ")) {
+        const t = line.slice(2);
+        const kind = t.startsWith("💡") ? "tip" : t.startsWith("⚠") ? "warn" : t.startsWith("🎯") ? "exam" : t.startsWith("🧠") ? "idea" : "plain";
+        out.push(el("blockquote", { class: "callout " + kind }, inline(t)));
+        i++; continue;
+      }
       const buf = [];
       while (i < lines.length && lines[i].trim() && !isBlockStart(lines[i])) { buf.push(lines[i].trim()); i++; }
       if (buf.length) out.push(el("p", {}, inline(buf.join(" "))));

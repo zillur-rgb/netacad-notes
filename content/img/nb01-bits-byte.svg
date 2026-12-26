@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <text x="360" y="32" text-anchor="middle" fill="#e8eef5" font-size="18" font-weight="700">The letter "A" as a computer stores it</text>
+  <text x="70" y="88" fill="#8fa3b8" font-size="13">You type:</text>
+  <rect x="160" y="58" width="60" height="50" rx="8" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="190" y="93" text-anchor="middle" fill="#4cc9f0" font-size="30" font-weight="700">A</text>
+  <path d="M235 83 h60" stroke="#8fa3b8" stroke-width="2"/><path d="M295 77 l10 6 -10 6z" fill="#8fa3b8"/>
+  <text x="330" y="88" fill="#8fa3b8" font-size="13">ASCII code turns it into 8 bits (= 1 byte):</text>
+  <g transform="translate(100,130)" font-size="26" font-weight="700" text-anchor="middle">
+    <g fill="#0d1b2a" stroke="#1f3a57" stroke-width="2">
+      <rect x="0" width="60" height="60" rx="6"/><rect x="65" width="60" height="60" rx="6"/><rect x="130" width="60" height="60" rx="6"/><rect x="195" width="60" height="60" rx="6"/>
+      <rect x="260" width="60" height="60" rx="6"/><rect x="325" width="60" height="60" rx="6"/><rect x="390" width="60" height="60" rx="6"/><rect x="455" width="60" height="60" rx="6"/>
+    </g>
+    <text x="30" y="40" fill="#8fa3b8">0</text><text x="95" y="40" fill="#52b788">1</text><text x="160" y="40" fill="#8fa3b8">0</text><text x="225" y="40" fill="#8fa3b8">0</text>
+    <text x="290" y="40" fill="#8fa3b8">0</text><text x="355" y="40" fill="#8fa3b8">0</text><text x="420" y="40" fill="#8fa3b8">0</text><text x="485" y="40" fill="#52b788">1</text>
+  </g>
+  <g transform="translate(100,215)" font-size="12" text-anchor="middle" fill="#8fa3b8">
+    <text x="30">bit</text><text x="95">bit</text><text x="160">bit</text><text x="225">bit</text><text x="290">bit</text><text x="355">bit</text><text x="420">bit</text><text x="485">bit</text>
+  </g>
+  <path d="M100 232 v10 h515 v-10" stroke="#f4a261" stroke-width="2" fill="none"/>
+  <text x="357" y="262" text-anchor="middle" fill="#f4a261" font-size="14" font-weight="700">8 bits together = 1 byte</text>
+  <text x="357" y="286" text-anchor="middle" fill="#8fa3b8" font-size="12">Each bit is like a light switch: 0 = off, 1 = on</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="360" rx="14" fill="#13283e"/>
+  <text x="360" y="32" text-anchor="middle" fill="#e8eef5" font-size="18" font-weight="700">Bandwidth vs throughput: think of a water pipe</text>
+  <!-- top: wide pipe -->
+  <text x="30" y="82" fill="#4cc9f0" font-size="14" font-weight="700">Bandwidth</text>
+  <text x="30" y="100" fill="#8fa3b8" font-size="12">how wide the pipe is</text>
+  <rect x="180" y="62" width="380" height="44" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="370" y="90" text-anchor="middle" fill="#4cc9f0" font-size="14">pipe can carry 100 Mbps</text>
+  <!-- middle: actual flow -->
+  <text x="30" y="160" fill="#52b788" font-size="14" font-weight="700">Throughput</text>
+  <text x="30" y="178" fill="#8fa3b8" font-size="12">how much really flows</text>
+  <rect x="180" y="140" width="380" height="44" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <rect x="182" y="152" width="266" height="20" rx="6" fill="#52b788"/>
+  <text x="315" y="167" text-anchor="middle" fill="#042033" font-size="13" font-weight="700">70 Mbps arrives</text>
+  <text x="580" y="160" fill="#8fa3b8" font-size="12">other traffic,</text><text x="580" y="176" fill="#8fa3b8" font-size="12">delays (latency)</text>
+  <!-- bottom: bottleneck -->
+  <text x="30" y="240" fill="#e76f51" font-size="14" font-weight="700">Slowest link</text>
+  <text x="30" y="258" fill="#8fa3b8" font-size="12">wins</text>
+  <g>
+    <rect x="180" y="222" width="140" height="44" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+    <rect x="320" y="236" width="100" height="16" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+    <rect x="420" y="222" width="140" height="44" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+    <text x="250" y="249" text-anchor="middle" fill="#e8eef5" font-size="12">1 Gbps</text>
+    <text x="370" y="283" text-anchor="middle" fill="#e76f51" font-size="12" font-weight="700">10 Mbps</text>
+    <text x="490" y="249" text-anchor="middle" fill="#e8eef5" font-size="12">1 Gbps</text>
+  </g>
+  <text x="580" y="240" fill="#e76f51" font-size="12">whole path is</text><text x="580" y="256" fill="#e76f51" font-size="12" font-weight="700">max 10 Mbps</text>
+  <text x="360" y="330" text-anchor="middle" fill="#8fa3b8" font-size="12">Throughput is almost always lower than bandwidth, and never faster than the slowest link.</text>
+</svg>

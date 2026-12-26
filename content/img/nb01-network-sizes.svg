@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="330" rx="14" fill="#13283e"/>
+  <text x="360" y="32" text-anchor="middle" fill="#e8eef5" font-size="18" font-weight="700">From small to huge: four sizes of network</text>
+  <!-- 1 small home -->
+  <g transform="translate(20,60)">
+    <rect width="155" height="230" rx="12" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+    <text x="77" y="28" text-anchor="middle" fill="#4cc9f0" font-size="15" font-weight="700">Small home</text>
+    <circle cx="77" cy="90" r="30" fill="#1f3a57"/><text x="77" y="96" text-anchor="middle" font-size="26">🏠</text>
+    <text x="77" y="150" text-anchor="middle" fill="#e8eef5" font-size="13">2 to 10 devices</text>
+    <text x="77" y="172" text-anchor="middle" fill="#8fa3b8" font-size="12">laptop, phone, TV</text>
+    <text x="77" y="210" text-anchor="middle" fill="#8fa3b8" font-size="12">e.g. your flat</text>
+  </g>
+  <!-- 2 SOHO -->
+  <g transform="translate(195,60)">
+    <rect width="155" height="230" rx="12" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+    <text x="77" y="28" text-anchor="middle" fill="#52b788" font-size="15" font-weight="700">SOHO</text>
+    <circle cx="77" cy="90" r="30" fill="#1f3a57"/><text x="77" y="96" text-anchor="middle" font-size="26">🏢</text>
+    <text x="77" y="150" text-anchor="middle" fill="#e8eef5" font-size="13">Small office /</text>
+    <text x="77" y="168" text-anchor="middle" fill="#e8eef5" font-size="13">home office</text>
+    <text x="77" y="210" text-anchor="middle" fill="#8fa3b8" font-size="12">e.g. a dentist's office</text>
+  </g>
+  <!-- 3 medium/large -->
+  <g transform="translate(370,60)">
+    <rect width="155" height="230" rx="12" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+    <text x="77" y="28" text-anchor="middle" fill="#f4a261" font-size="15" font-weight="700">Medium to large</text>
+    <circle cx="77" cy="90" r="30" fill="#1f3a57"/><text x="77" y="96" text-anchor="middle" font-size="26">🏫</text>
+    <text x="77" y="150" text-anchor="middle" fill="#e8eef5" font-size="13">Hundreds or</text>
+    <text x="77" y="168" text-anchor="middle" fill="#e8eef5" font-size="13">thousands of hosts</text>
+    <text x="77" y="210" text-anchor="middle" fill="#8fa3b8" font-size="12">e.g. a university</text>
+  </g>
+  <!-- 4 world wide -->
+  <g transform="translate(545,60)">
+    <rect width="155" height="230" rx="12" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+    <text x="77" y="28" text-anchor="middle" fill="#e76f51" font-size="15" font-weight="700">World wide</text>
+    <circle cx="77" cy="90" r="30" fill="#1f3a57"/><text x="77" y="96" text-anchor="middle" font-size="26">🌍</text>
+    <text x="77" y="150" text-anchor="middle" fill="#e8eef5" font-size="13">The internet:</text>
+    <text x="77" y="168" text-anchor="middle" fill="#e8eef5" font-size="13">network of networks</text>
+    <text x="77" y="210" text-anchor="middle" fill="#8fa3b8" font-size="12">millions of computers</text>
+  </g>
+  <g fill="#8fa3b8"><path d="M191 175 l-12 -6 v12z"/><path d="M366 175 l-12 -6 v12z"/><path d="M541 175 l-12 -6 v12z"/></g>
+  <text x="360" y="316" text-anchor="middle" fill="#8fa3b8" font-size="12">Bigger network = more devices, more places, more people to manage it</text>
+</svg>

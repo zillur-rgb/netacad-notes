@@ -22,3 +22,20 @@ details.course > summary .course-name { flex: 1; }
 details.course > summary .course-count { font-weight: 400; font-size: 0.85rem; white-space: nowrap; }
 details.course > .card { margin: 0.5rem 0.7rem; width: calc(100% - 1.4rem); }
 details.course[open] { padding-bottom: 0.4rem; }
+
+/* Diagrams */
+figure.diagram { margin: 1rem 0; }
+figure.diagram img { width: 100%; height: auto; display: block; border-radius: 12px; }
+figure.diagram figcaption { color: var(--muted); font-size: 0.85rem; text-align: center; margin-top: 0.35rem; }
+
+/* Callout boxes */
+blockquote.callout { margin: 0.8rem 0; padding: 0.65rem 0.85rem; border-radius: 10px; border-left: 4px solid #5b8def; background: rgba(91,141,239,0.10); line-height: 1.5; }
+blockquote.callout.tip  { border-left-color: #4cc9f0; background: rgba(76,201,240,0.10); }
+blockquote.callout.warn { border-left-color: #e76f51; background: rgba(231,111,81,0.12); }
+blockquote.callout.exam { border-left-color: #f4a261; background: rgba(244,162,97,0.12); }
+blockquote.callout.idea { border-left-color: #52b788; background: rgba(82,183,136,0.12); }
+
+/* Tap-to-reveal self-check */
+details.selfcheck { margin: 0.5rem 0; border: 1px solid rgba(127,127,127,0.35); border-radius: 10px; padding: 0.55rem 0.8rem; background: rgba(127,127,127,0.06); }
+details.selfcheck > summary { cursor: pointer; font-weight: 600; line-height: 1.45; }
+details.selfcheck > .answer { margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px dashed rgba(127,127,127,0.4); color: #b7f0d2; line-height: 1.5; }

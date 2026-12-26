@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="360" rx="14" fill="#13283e"/>
+  <text x="360" y="32" text-anchor="middle" fill="#e8eef5" font-size="18" font-weight="700">The internet = many local networks joined together</text>
+  <!-- center cloud -->
+  <g transform="translate(360,190)">
+    <ellipse rx="130" ry="62" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+    <text y="-8" text-anchor="middle" fill="#4cc9f0" font-size="16" font-weight="700">ISPs + backbone</text>
+    <text y="14" text-anchor="middle" fill="#e8eef5" font-size="12">fiber cables, routers,</text>
+    <text y="30" text-anchor="middle" fill="#e8eef5" font-size="12">undersea cables, satellites</text>
+  </g>
+  <g stroke="#8fa3b8" stroke-width="2" stroke-dasharray="5 4">
+    <line x1="150" y1="95" x2="270" y2="150"/><line x1="570" y1="95" x2="450" y2="150"/>
+    <line x1="150" y1="290" x2="270" y2="230"/><line x1="570" y1="290" x2="450" y2="230"/>
+  </g>
+  <g font-size="13">
+    <g transform="translate(40,60)"><rect width="200" height="60" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/><text x="100" y="26" text-anchor="middle" fill="#52b788" font-weight="700">🏠 Your home network</text><text x="100" y="46" text-anchor="middle" fill="#8fa3b8" font-size="12">laptop, phone, smart TV</text></g>
+    <g transform="translate(480,60)"><rect width="200" height="60" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/><text x="100" y="26" text-anchor="middle" fill="#f4a261" font-weight="700">🏥 Hospital network</text><text x="100" y="46" text-anchor="middle" fill="#8fa3b8" font-size="12">PCs, printers, medical devices</text></g>
+    <g transform="translate(40,260)"><rect width="200" height="60" rx="10" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/><text x="100" y="26" text-anchor="middle" fill="#e76f51" font-weight="700">🏫 School network</text><text x="100" y="46" text-anchor="middle" fill="#8fa3b8" font-size="12">classrooms, Wi-Fi, servers</text></g>
+    <g transform="translate(480,260)"><rect width="200" height="60" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/><text x="100" y="26" text-anchor="middle" fill="#c77dff" font-weight="700">☁️ Google / Netflix</text><text x="100" y="46" text-anchor="middle" fill="#8fa3b8" font-size="12">big data centers with servers</text></g>
+  </g>
+  <text x="360" y="346" text-anchor="middle" fill="#8fa3b8" font-size="12">Nobody owns the whole thing. Each network belongs to someone; they all agree on common standards.</text>
+</svg>

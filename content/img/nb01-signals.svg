@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="340" rx="14" fill="#13283e"/>
+  <text x="360" y="32" text-anchor="middle" fill="#e8eef5" font-size="18" font-weight="700">Three ways to send the same bits 1 0 1 1 0</text>
+  <g font-size="14">
+    <!-- electrical -->
+    <text x="30" y="85" fill="#f4a261" font-weight="700">⚡ Electrical</text><text x="30" y="104" fill="#8fa3b8" font-size="12">copper cable</text>
+    <path d="M200 100 h0 v-30 h70 v30 h70 v-30 h140 v30 h70" stroke="#f4a261" stroke-width="3" fill="none"/>
+    <text x="600" y="90" fill="#8fa3b8" font-size="12">voltage high = 1</text><text x="600" y="106" fill="#8fa3b8" font-size="12">voltage low = 0</text>
+    <!-- optical -->
+    <text x="30" y="185" fill="#4cc9f0" font-weight="700">💡 Optical</text><text x="30" y="204" fill="#8fa3b8" font-size="12">fiber-optic cable</text>
+    <rect x="200" y="175" width="350" height="16" rx="8" fill="#0d1b2a" stroke="#1f3a57"/>
+    <g fill="#4cc9f0"><circle cx="235" cy="183" r="9"/><circle cx="375" cy="183" r="9"/><circle cx="445" cy="183" r="9"/></g>
+    <g fill="none" stroke="#1f3a57" stroke-width="2"><circle cx="305" cy="183" r="9"/><circle cx="515" cy="183" r="9"/></g>
+    <text x="600" y="180" fill="#8fa3b8" font-size="12">light on = 1</text><text x="600" y="196" fill="#8fa3b8" font-size="12">light off = 0</text>
+    <!-- wireless -->
+    <text x="30" y="275" fill="#52b788" font-weight="700">📶 Wireless</text><text x="30" y="294" fill="#8fa3b8" font-size="12">through the air</text>
+    <path d="M200 280 q17.5 -30 35 0 t35 0 t35 0 t35 0 t35 0 t35 0 t35 0 t35 0 t35 0 t35 0" stroke="#52b788" stroke-width="3" fill="none"/>
+    <text x="600" y="272" fill="#8fa3b8" font-size="12">waves are changed</text><text x="600" y="288" fill="#8fa3b8" font-size="12">to carry the bits</text>
+  </g>
+  <text x="360" y="328" text-anchor="middle" fill="#8fa3b8" font-size="12">Home: copper + Wi-Fi.   Big networks and long distances: fiber.</text>
+</svg>
