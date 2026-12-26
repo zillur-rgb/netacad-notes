@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="230" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">The parts of an Ethernet frame</text>
+  <text x="360.0" y="216" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">MAC addresses only work inside one local network.</text>
+  <rect x="30" y="80" width="140" height="55" rx="4" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="100.0" y="113" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">Destination MAC</text>
+  <text x="100.0" y="160" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">where to</text>
+  <rect x="170" y="80" width="130" height="55" rx="4" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="235.0" y="113" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">Source MAC</text>
+  <text x="235.0" y="160" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">from whom</text>
+  <rect x="300" y="80" width="70" height="55" rx="4" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="335.0" y="113" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">Type</text>
+  <text x="335.0" y="160" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">what's inside</text>
+  <rect x="370" y="80" width="240" height="55" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="490.0" y="113" fill="#8fa3b8" font-size="13" font-weight="700" text-anchor="middle">Data (payload)</text>
+  <text x="490.0" y="160" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">the real message</text>
+  <rect x="610" y="80" width="80" height="55" rx="4" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="650.0" y="113" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">FCS</text>
+  <text x="650.0" y="160" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">damage check</text>
+  <text x="30" y="70" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="start">header</text>
+  <text x="690" y="70" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="end">trailer</text>
+</svg>
