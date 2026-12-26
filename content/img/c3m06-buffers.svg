@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="320" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Where a switch keeps frames while they wait</text>
+  <text x="360.0" y="306" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Shared memory helps when a fast port (10 Gbps server) sends to slow ports (1 Gbps PCs).</text>
+  <text x="185" y="70" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">Port-based memory</text>
+  <text x="40" y="115" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">Port 1</text>
+  <rect x="100" y="95" width="46" height="30" rx="4" fill="#3a2a17" stroke="#f4a261" stroke-width="2"/>
+  <rect x="152" y="95" width="46" height="30" rx="4" fill="#3a2a17" stroke="#f4a261" stroke-width="2"/>
+  <rect x="204" y="95" width="46" height="30" rx="4" fill="#3a2a17" stroke="#f4a261" stroke-width="2"/>
+  <rect x="256" y="95" width="46" height="30" rx="4" fill="#3a2a17" stroke="#f4a261" stroke-width="2"/>
+  <text x="40" y="170" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">Port 2</text>
+  <rect x="100" y="150" width="46" height="30" rx="4" fill="#3a2a17" stroke="#f4a261" stroke-width="2"/>
+  <rect x="152" y="150" width="46" height="30" rx="4" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <rect x="204" y="150" width="46" height="30" rx="4" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <rect x="256" y="150" width="46" height="30" rx="4" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="40" y="225" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">Port 3</text>
+  <rect x="100" y="205" width="46" height="30" rx="4" fill="#3a2a17" stroke="#f4a261" stroke-width="2"/>
+  <rect x="152" y="205" width="46" height="30" rx="4" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <rect x="204" y="205" width="46" height="30" rx="4" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <rect x="256" y="205" width="46" height="30" rx="4" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="185" y="265" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">each port has its own queue: one full queue blocks</text>
+  <text x="540" y="70" fill="#52b788" font-size="15" font-weight="700" text-anchor="middle">Shared memory</text>
+  <rect x="400" y="90" width="280" height="160" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <rect x="412" y="102" width="46" height="36" rx="4" fill="#1d3b2b" stroke="#52b788" stroke-width="2"/>
+  <rect x="466" y="102" width="46" height="36" rx="4" fill="#1d3b2b" stroke="#52b788" stroke-width="2"/>
+  <rect x="520" y="102" width="46" height="36" rx="4" fill="#1d3b2b" stroke="#52b788" stroke-width="2"/>
+  <rect x="574" y="102" width="46" height="36" rx="4" fill="#1d3b2b" stroke="#52b788" stroke-width="2"/>
+  <rect x="628" y="102" width="46" height="36" rx="4" fill="#1d3b2b" stroke="#52b788" stroke-width="2"/>
+  <rect x="412" y="150" width="46" height="36" rx="4" fill="#1d3b2b" stroke="#52b788" stroke-width="2"/>
+  <rect x="466" y="150" width="46" height="36" rx="4" fill="#1d3b2b" stroke="#52b788" stroke-width="2"/>
+  <rect x="520" y="150" width="46" height="36" rx="4" fill="#1d3b2b" stroke="#52b788" stroke-width="2"/>
+  <rect x="574" y="150" width="46" height="36" rx="4" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <rect x="628" y="150" width="46" height="36" rx="4" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <rect x="412" y="198" width="46" height="36" rx="4" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <rect x="466" y="198" width="46" height="36" rx="4" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <rect x="520" y="198" width="46" height="36" rx="4" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <rect x="574" y="198" width="46" height="36" rx="4" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <rect x="628" y="198" width="46" height="36" rx="4" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="540" y="265" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">one big pool used by all ports: fewer dropped frames</text>
+</svg>
