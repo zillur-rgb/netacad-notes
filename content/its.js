@@ -70,3 +70,16 @@ window.ITS_ADD("its2m3", "IT Support Course 2", "Module 3: Troubleshooting Mobil
   { level: "exam", q: "Why set a backup PIN when using fingerprint unlock?", options: ["Fingerprints are easy to copy", "Biometrics can fail, e.g. dirty sensor", "The law requires it", "It saves battery"], answer: 1, why: "The PIN is the fallback." },
   { level: "exam", q: "Which cloud provider is described as the market leader with the widest range of services?", options: ["Google Cloud", "Microsoft Azure", "AWS", "Dropbox"], answer: 2, why: "Amazon Web Services." }
 ]);
+
+window.ITS_ADD("its3m1", "IT Support Course 3", "Module 1: Troubleshooting Common Services and Peripheral Connectivity Issues", [
+  { level: "easy", q: "What is Active Directory?", options: ["A web browser", "Microsoft's directory service for users, computers and groups", "A backup tool", "A printer driver"], answer: 1, why: "It runs on domain controllers." },
+  { level: "easy", q: "Which command applies new Group Policy settings immediately?", options: ["ipconfig /renew", "gpupdate /force", "chkdsk", "netstat"], answer: 1, why: "Then sign out and in if it affects the profile." },
+  { level: "easy", q: "What is a print queue?", options: ["A list of printers", "The list of print jobs waiting to print", "A toner type", "A network cable"], answer: 1, why: "Stuck jobs here block printing." },
+  { level: "tricky", q: "One user can't see a shared folder that colleagues use. First check?", options: ["Replace the server", "The user's group membership", "Reinstall Windows", "The printer driver"], answer: 1, why: "Groups decide access to shares." },
+  { level: "tricky", q: "An account locks every morning right after you unlock it. Most likely?", options: ["A virus on the server", "A device still tries an old saved password", "The user types too fast", "MFA is off"], answer: 1, why: "Find the source of the wrong attempts." },
+  { level: "tricky", q: "A printer is online but prints nothing. Best first step?", options: ["Buy a new printer", "Clear stuck jobs in the print queue", "Update BIOS", "Map a network drive"], answer: 1, why: "Then restart printer and spooler, then check the driver." },
+  { level: "interview", q: "A caller says 'I'm the CFO, reset my password now'. What do you do first?", options: ["Reset immediately", "Verify the caller's identity", "Disable MFA", "Unlock all accounts"], answer: 1, why: "Never reset without verifying identity (social engineering)." },
+  { level: "interview", q: "The MFA code never arrives on the user's phone. Which check fits?", options: ["Phone time, resend code, right account in the authenticator", "Clear the print queue", "gpupdate /force", "Change the boot order"], answer: 0, why: "Wrong time or wrong linked account breaks codes." },
+  { level: "exam", q: "Which protocol is used to map Windows file shares like \\\\server\\share?", options: ["SMTP", "SMB", "SNMP", "SSH"], answer: 1, why: "Server Message Block." },
+  { level: "exam", q: "An external disk doesn't appear in File Explorer. Which tool shows whether Windows sees it at all?", options: ["Task Manager", "Disk Management", "Event Viewer", "Group Policy"], answer: 1, why: "It shows unformatted or offline drives too." }
+]);

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="280" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Account locked again and again?</text>
+  <text x="360.0" y="266" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Find the SOURCE of the wrong attempts first, then unlock. Always verify identity before a reset.</text>
+  <circle cx="110" cy="140" r="26" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <text x="110" y="148" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">📱</text>
+  <text x="110" y="184" fill="#e76f51" font-size="13" font-weight="700" text-anchor="middle">Old phone</text>
+  <text x="110" y="200" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">saved OLD password</text>
+  <circle cx="360" cy="140" r="26" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="360" y="148" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🗄️</text>
+  <text x="360" y="184" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">Active Directory</text>
+  <text x="360" y="200" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">5 wrong tries → lock</text>
+  <circle cx="610" cy="140" r="26" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="610" y="148" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🧑</text>
+  <text x="610" y="184" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">User</text>
+  <text x="610" y="200" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">"I'm locked out!"</text>
+  <line x1="140" y1="140" x2="330" y2="140" stroke="#e76f51" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="235.0" y="132.0" fill="#e76f51" font-size="12" font-weight="400" text-anchor="middle">tries in background</text>
+  <line x1="390" y1="140" x2="580" y2="140" stroke="#c77dff" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="485.0" y="132.0" fill="#c77dff" font-size="12" font-weight="400" text-anchor="middle">account locked</text>
+</svg>
