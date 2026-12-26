@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="340" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Reading ls -l and its permissions</text>
+  <text x="360.0" y="326" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">r = read, w = write, x = execute (run a file / enter a folder). root can override all of this.</text>
+  <rect x="40" y="62" width="30" height="38" rx="4" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="55" y="88" fill="#4cc9f0" font-size="18" font-weight="700" text-anchor="middle">-</text>
+  <rect x="74" y="62" width="30" height="38" rx="4" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <text x="89" y="88" fill="#52b788" font-size="18" font-weight="700" text-anchor="middle">r</text>
+  <rect x="108" y="62" width="30" height="38" rx="4" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <text x="123" y="88" fill="#52b788" font-size="18" font-weight="700" text-anchor="middle">w</text>
+  <rect x="142" y="62" width="30" height="38" rx="4" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <text x="157" y="88" fill="#52b788" font-size="18" font-weight="700" text-anchor="middle">x</text>
+  <rect x="176" y="62" width="30" height="38" rx="4" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="191" y="88" fill="#f4a261" font-size="18" font-weight="700" text-anchor="middle">r</text>
+  <rect x="210" y="62" width="30" height="38" rx="4" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="225" y="88" fill="#f4a261" font-size="18" font-weight="700" text-anchor="middle">-</text>
+  <rect x="244" y="62" width="30" height="38" rx="4" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="259" y="88" fill="#f4a261" font-size="18" font-weight="700" text-anchor="middle">x</text>
+  <rect x="278" y="62" width="30" height="38" rx="4" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="293" y="88" fill="#c77dff" font-size="18" font-weight="700" text-anchor="middle">r</text>
+  <rect x="312" y="62" width="30" height="38" rx="4" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="327" y="88" fill="#c77dff" font-size="18" font-weight="700" text-anchor="middle">-</text>
+  <rect x="346" y="62" width="30" height="38" rx="4" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="361" y="88" fill="#c77dff" font-size="18" font-weight="700" text-anchor="middle">-</text>
+  <text x="390" y="88" fill="#e8eef5" font-size="14" font-weight="400" text-anchor="start">1  anna  staff  2048  Dec 26 10:15  backup.sh</text>
+  <text x="40" y="125" fill="#4cc9f0" font-size="12" font-weight="400" text-anchor="start">first sign: - = file, d = folder</text>
+  <rect x="40" y="150" width="205" height="75" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="142.5" y="174" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">owner anna: rwx</text>
+  <text x="142.5" y="192" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">read, write, run</text>
+  <rect x="265" y="150" width="205" height="75" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="367.5" y="174" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">group staff: r-x</text>
+  <text x="367.5" y="192" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">read, run</text>
+  <rect x="490" y="150" width="205" height="75" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="592.5" y="174" fill="#c77dff" font-size="14" font-weight="700" text-anchor="middle">others: r--</text>
+  <text x="592.5" y="192" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">read only</text>
+  <text x="360" y="262" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Then: links · owner · group · size · date and time · name</text>
+  <text x="360" y="290" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="middle">Need admin rights? Put sudo in front:  sudo apt update</text>
+</svg>

@@ -44,3 +44,16 @@ window.ITS_ADD("its2m1", "IT Support Course 2", "Module 1: Troubleshooting the W
   { level: "exam", q: "Which is a typical advantage of UEFI over BIOS?", options: ["16-bit and text only", "Supports large drives and better security", "Only works with floppy disks", "No boot order"], answer: 1, why: "UEFI is 64-bit, graphical, supports large drives and Secure Boot." },
   { level: "exam", q: "You must install Windows from a USB stick but the PC boots from the hard drive. What do you change?", options: ["Power mode", "Boot order in BIOS/UEFI", "Display scaling", "BitLocker"], answer: 1, why: "Move the USB drive to the top of the boot order." }
 ]);
+
+window.ITS_ADD("its2m2", "IT Support Course 2", "Module 2: Troubleshooting Linux and macOS", [
+  { level: "easy", q: "What is the macOS equivalent of Windows Task Manager?", options: ["Finder", "Activity Monitor", "Disk Utility", "Time Machine"], answer: 1, why: "Quit or Force Quit frozen apps there." },
+  { level: "easy", q: "Which macOS tool makes local backups?", options: ["AirDrop", "Time Machine", "Gatekeeper", "Spotlight"], answer: 1, why: "Hourly, daily, then weekly backups." },
+  { level: "easy", q: "Which command shows the manual for ls?", options: ["help ls", "man ls", "info -ls", "ls --manual"], answer: 1, why: "man opens the manual page." },
+  { level: "tricky", q: "What does -rw-r--r-- mean?", options: ["Folder, everyone can write", "File; owner read/write, group and others read only", "File; everyone can run it", "Folder; only owner can enter"], answer: 1, why: "First '-' = file; then rw- / r-- / r--." },
+  { level: "tricky", q: "What does the x permission mean on a directory?", options: ["Delete it", "Enter it", "Rename it", "Hide it"], answer: 1, why: "x lets you cd into the folder." },
+  { level: "tricky", q: "Which service runs scheduled tasks on Linux and macOS?", options: ["sudo", "cron", "kernel", "shell"], answer: 1, why: "The schedule is the crontab." },
+  { level: "interview", q: "A Mac video-call app can't use the camera. Where do you look?", options: ["Disk Utility", "System Settings › Privacy & Security", "Activity Monitor", "Time Machine"], answer: 1, why: "Apps need permission for camera and microphone." },
+  { level: "interview", q: "AirDrop can't find a nearby iPhone. Which is NOT one of the checks?", options: ["Within about 9 m", "Bluetooth and Wi-Fi on", "Visibility Contacts Only/Everyone", "Ethernet cable plugged in"], answer: 3, why: "AirDrop uses Bluetooth and Wi-Fi, no cable." },
+  { level: "exam", q: "What does the shell do?", options: ["Stores files", "Reads your commands and passes them to the OS", "Shares CPU time between programs", "Encrypts the disk"], answer: 1, why: "Sharing CPU and memory is the kernel's job." },
+  { level: "exam", q: "Ubuntu runs inside VirtualBox on a Windows PC. Which statement is right?", options: ["Ubuntu is the host", "Windows is the guest", "Windows is the host, Ubuntu the guest; VirtualBox is Type 2", "VirtualBox is a Type 1 hypervisor"], answer: 2, why: "Type 2 hypervisors run as an app on a host OS." }
+]);
