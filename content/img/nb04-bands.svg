@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="260" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">The two Wi-Fi bands at home</text>
+  <text x="360.0" y="246" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Both bands are unlicensed: anyone may use them without a permit.</text>
+  <rect x="30" y="65" width="310" height="140" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="185.0" y="89" fill="#f4a261" font-size="18" font-weight="700" text-anchor="middle">2.4 GHz</text>
+  <text x="185.0" y="107" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">longer range, passes walls better</text>
+  <text x="185.0" y="124" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">more crowded (Bluetooth, neighbours)</text>
+  <text x="185.0" y="141" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">802.11 b / g / n</text>
+  <rect x="380" y="65" width="310" height="140" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="535.0" y="89" fill="#4cc9f0" font-size="18" font-weight="700" text-anchor="middle">5 GHz</text>
+  <text x="535.0" y="107" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">faster, more channels</text>
+  <text x="535.0" y="124" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">shorter range</text>
+  <text x="535.0" y="141" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">802.11 a / n / ac</text>
+</svg>
