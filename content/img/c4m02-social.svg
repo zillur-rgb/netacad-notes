@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="330" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Social engineering: hacking people, not computers</text>
+  <text x="360.0" y="316" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Tactics: authority, intimidation, consensus, scarcity, urgency, familiarity, trust.</text>
+  <rect x="25" y="60" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="130.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🎣</text>
+  <text x="130.0" y="114" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">Phishing</text>
+  <text x="130.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">fake email from a</text>
+  <text x="130.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">"trusted" sender</text>
+  <rect x="255" y="60" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="360.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">👀</text>
+  <text x="360.0" y="114" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">Shoulder surfing</text>
+  <text x="360.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">watching your PIN</text>
+  <text x="360.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">or screen</text>
+  <rect x="485" y="60" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="590.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🗑️</text>
+  <text x="590.0" y="114" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">Dumpster diving</text>
+  <text x="590.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">searching the</text>
+  <text x="590.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">trash for papers</text>
+  <rect x="25" y="180" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="130.0" y="210" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🚪</text>
+  <text x="130.0" y="234" fill="#c77dff" font-size="14" font-weight="700" text-anchor="middle">Tailgating</text>
+  <text x="130.0" y="252" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">following you</text>
+  <text x="130.0" y="269" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">through a secure door</text>
+  <rect x="255" y="180" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="360.0" y="210" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🎭</text>
+  <text x="360.0" y="234" fill="#e76f51" font-size="14" font-weight="700" text-anchor="middle">Impersonation</text>
+  <text x="360.0" y="252" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">pretending to be</text>
+  <text x="360.0" y="269" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">IT, the boss…</text>
+  <rect x="485" y="180" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#ffd166" stroke-width="2"/>
+  <text x="590.0" y="210" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🌐</text>
+  <text x="590.0" y="234" fill="#ffd166" font-size="14" font-weight="700" text-anchor="middle">Typosquatting</text>
+  <text x="590.0" y="252" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">paypa1.com</text>
+  <text x="590.0" y="269" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">fake domain</text>
+</svg>

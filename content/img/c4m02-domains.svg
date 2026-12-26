@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="280" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Threat domains: where attackers can get in</text>
+  <text x="360.0" y="266" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Each domain has its own weak points. Users are often the weakest link.</text>
+  <rect x="15" y="60" width="128" height="150" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="79.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🧑</text>
+  <text x="79.0" y="114" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">Users</text>
+  <text x="79.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">unaware, careless,</text>
+  <text x="79.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">bad downloads</text>
+  <rect x="156" y="60" width="128" height="150" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="220.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">💻</text>
+  <text x="220.0" y="114" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">Devices</text>
+  <text x="220.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">unattended,</text>
+  <text x="220.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">USB, outdated</text>
+  <rect x="297" y="60" width="128" height="150" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="361.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🏢</text>
+  <text x="361.0" y="114" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">LAN</text>
+  <text x="361.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">malware, rogue</text>
+  <text x="361.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">devices, servers</text>
+  <rect x="438" y="60" width="128" height="150" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="502.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">☁️</text>
+  <text x="502.0" y="114" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">Cloud</text>
+  <text x="502.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">scans, config</text>
+  <text x="502.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">errors, shared</text>
+  <rect x="579" y="60" width="128" height="150" rx="10" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="643.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🧩</text>
+  <text x="643.0" y="114" fill="#e76f51" font-size="13" font-weight="700" text-anchor="middle">Applications</text>
+  <text x="643.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">bugs, downtime,</text>
+  <text x="643.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">data loss</text>
+</svg>
