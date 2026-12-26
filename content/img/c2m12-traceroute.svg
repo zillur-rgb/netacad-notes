@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="450" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">How traceroute finds every hop</text>
+  <text x="360.0" y="436" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Each router that drops a packet (TTL 0) answers with Time Exceeded, which reveals it and its round-trip time.</text>
+  <circle cx="80" cy="95" r="26" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="80" y="103" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="80" y="139" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">PC</text>
+  <circle cx="250" cy="95" r="26" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="250" y="103" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">📡</text>
+  <text x="250" y="139" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">R1</text>
+  <circle cx="420" cy="95" r="26" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="420" y="103" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">📡</text>
+  <text x="420" y="139" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">R2</text>
+  <circle cx="590" cy="95" r="26" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <text x="590" y="103" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🗄️</text>
+  <text x="590" y="139" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">Server</text>
+  <line x1="110" y1="175" x2="220" y2="175" stroke="#f4a261" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="120" y="168" fill="#f4a261" font-size="12" font-weight="700" text-anchor="start">TTL 1</text>
+  <text x="230" y="180" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start"></text>
+  <text x="360" y="195" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">R1 says Time Exceeded → hop 1</text>
+  <line x1="110" y1="225" x2="390" y2="225" stroke="#f4a261" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="120" y="218" fill="#f4a261" font-size="12" font-weight="700" text-anchor="start">TTL 2</text>
+  <text x="400" y="230" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start"></text>
+  <text x="360" y="245" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">R2 says Time Exceeded → hop 2</text>
+  <line x1="110" y1="275" x2="560" y2="275" stroke="#f4a261" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="120" y="268" fill="#f4a261" font-size="12" font-weight="700" text-anchor="start">TTL 3</text>
+  <text x="620" y="280" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start"></text>
+  <text x="360" y="295" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Server replies → destination reached</text>
+  <rect x="160" y="320" width="400" height="90" rx="4" fill="#0a1420" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="185" y="345" fill="#f4a261" font-size="13" font-weight="400" text-anchor="start">1</text>
+  <text x="230" y="345" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">2 ms</text>
+  <text x="330" y="345" fill="#4cc9f0" font-size="13" font-weight="400" text-anchor="start">10.0.0.1</text>
+  <text x="185" y="369" fill="#f4a261" font-size="13" font-weight="400" text-anchor="start">2</text>
+  <text x="230" y="369" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">9 ms</text>
+  <text x="330" y="369" fill="#4cc9f0" font-size="13" font-weight="400" text-anchor="start">10.0.1.1</text>
+  <text x="185" y="393" fill="#f4a261" font-size="13" font-weight="400" text-anchor="start">3</text>
+  <text x="230" y="393" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">15 ms</text>
+  <text x="330" y="393" fill="#4cc9f0" font-size="13" font-weight="400" text-anchor="start">203.0.113.10</text>
+</svg>
