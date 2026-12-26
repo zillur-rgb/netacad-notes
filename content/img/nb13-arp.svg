@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="420" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">ARP in 3 steps</text>
+  <text x="360.0" y="406" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Next time PC1 looks in its ARP table first, so no broadcast is needed.</text>
+  <circle cx="90" cy="120" r="26" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="90" y="128" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="90" y="164" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">PC1</text>
+  <text x="90" y="180" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">knows IP .30, not the MAC</text>
+  <circle cx="300" cy="120" r="26" fill="#1f3a57" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="300" y="128" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="300" y="164" fill="#8fa3b8" font-size="13" font-weight="700" text-anchor="middle">PC2</text>
+  <text x="300" y="180" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">.20</text>
+  <circle cx="450" cy="120" r="26" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <text x="450" y="128" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🖨️</text>
+  <text x="450" y="164" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">Printer</text>
+  <text x="450" y="180" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">.30</text>
+  <circle cx="600" cy="120" r="26" fill="#1f3a57" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="600" y="128" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="600" y="164" fill="#8fa3b8" font-size="13" font-weight="700" text-anchor="middle">PC3</text>
+  <text x="600" y="180" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">.40</text>
+  <line x1="125" y1="100" x2="600" y2="100" stroke="#4cc9f0" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+  <text x="360" y="70" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">① broadcast to FF:FF:FF:FF:FF:FF: "Who has 192.168.1.30?"</text>
+  <line x1="440" y1="215" x2="120" y2="215" stroke="#52b788" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="290" y="240" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">② only .30 answers: "That's me, my MAC is BB"</text>
+  <rect x="60" y="270" width="300" height="100" rx="6" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="210" y="292" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">③ PC1 saves it in its ARP table</text>
+  <text x="85" y="322" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">IP address</text>
+  <text x="240" y="322" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">MAC</text>
+  <text x="85" y="347" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">192.168.1.30</text>
+  <text x="240" y="347" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">BB</text>
+  <text x="400" y="305" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">the others compare the IP,</text>
+  <text x="400" y="323" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">see it's not theirs</text>
+  <text x="400" y="341" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">and stay quiet</text>
+</svg>
