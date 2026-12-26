@@ -122,3 +122,16 @@ window.ITS_ADD("its4m1", "IT Support Course 4", "Module 1: Troubleshooting Commo
   { level: "exam", q: "A user's app won't install. Which is NOT one of the four requirements to compare?", options: ["Processor architecture", "RAM", "Monitor brand", "Disk space"], answer: 2, why: "Processor architecture, RAM, GPU, disk space." },
   { level: "exam", q: "In macOS ifconfig output, which field shows the IPv4 address?", options: ["ether", "inet", "inet6", "en0"], answer: 1, why: "inet6 = IPv6, ether = MAC, en0 = the interface." }
 ]);
+
+window.ITS_ADD("its4m2", "IT Support Course 4", "Module 2: Common Hardware Upgrades", [
+  { level: "easy", q: "What does a power supply do?", options: ["Converts DC to AC", "Converts AC wall power to DC", "Stores files", "Cools the CPU"], answer: 1, why: "Computer parts need low-voltage DC." },
+  { level: "easy", q: "Which memory loses its contents when the power is off?", options: ["ROM", "RAM", "SSD", "HDD"], answer: 1, why: "RAM is temporary; ROM keeps instructions." },
+  { level: "easy", q: "Which is passive cooling?", options: ["Case fan", "CPU fan cooler", "Heat sink", "Liquid pump"], answer: 2, why: "Passive = no power." },
+  { level: "tricky", q: "What does the motherboard chipset decide?", options: ["Case colour", "Number of USB ports, PCIe lanes and memory channels", "Monitor size", "Wi-Fi password"], answer: 1, why: "Chipset = features; form factor = space." },
+  { level: "tricky", q: "An M.2 slot is…", options: ["always NVMe", "a card shape that can carry SATA or NVMe", "a USB port", "a power connector"], answer: 1, why: "Check which protocol the slot and drive support." },
+  { level: "tricky", q: "Which list shows RAM modules the motherboard maker has tested?", options: ["QVL", "ARP table", "Event log", "DNS zone"], answer: 0, why: "Qualified Vendor List (also HCL)." },
+  { level: "interview", q: "A new graphics card won't power on. The PSU has no 8-pin PCIe plug. What's the issue?", options: ["Driver", "Missing PCIe power connector / PSU not suitable", "Wrong SSID", "Malware"], answer: 1, why: "Keyed connectors: no plug, no power. Upgrade the PSU." },
+  { level: "interview", q: "Old company laptops will be recycled. What must happen first?", options: ["Format the drives", "Delete the user folders", "Wipe to a standard (e.g. NIST 800-88) or destroy the drives, and document it", "Nothing"], answer: 2, why: "Formatted data can be recovered." },
+  { level: "exam", q: "Which PSU form factor is most common today, with an extra CPU power connector?", options: ["AT", "ATX12V", "EPS12V", "Mini-ITX"], answer: 1, why: "AT is obsolete; EPS12V is for servers." },
+  { level: "exam", q: "Where do Windows Update drivers get their compatibility testing?", options: ["WHQL", "WEEE", "NIST", "ISO 14001"], answer: 0, why: "Windows Hardware Quality Labs." }
+]);

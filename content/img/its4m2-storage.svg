@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Storage: HDD vs SSD and how they connect</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">M.2 is a SHAPE; it can carry SATA (slower) or NVMe (much faster).</text>
+  <rect x="30" y="60" width="310" height="110" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="185.0" y="84" fill="#f4a261" font-size="16" font-weight="700" text-anchor="middle">HDD</text>
+  <text x="185.0" y="102" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">spinning magnetic platters</text>
+  <text x="185.0" y="119" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">cheaper per GB, slower</text>
+  <rect x="380" y="60" width="310" height="110" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="535.0" y="84" fill="#52b788" font-size="16" font-weight="700" text-anchor="middle">SSD</text>
+  <text x="535.0" y="102" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">no moving parts</text>
+  <text x="535.0" y="119" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">much faster, more robust</text>
+  <rect x="30" y="185" width="200" height="70" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="130.0" y="209" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">SATA</text>
+  <text x="130.0" y="227" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">common internal</text>
+  <text x="130.0" y="244" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">drive connection</text>
+  <rect x="260" y="185" width="200" height="70" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="360.0" y="209" fill="#c77dff" font-size="14" font-weight="700" text-anchor="middle">NVMe</text>
+  <text x="360.0" y="227" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">SSD over PCIe,</text>
+  <text x="360.0" y="244" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">much faster</text>
+  <rect x="490" y="185" width="200" height="70" rx="10" fill="#0d1b2a" stroke="#ffd166" stroke-width="2"/>
+  <text x="590.0" y="209" fill="#ffd166" font-size="14" font-weight="700" text-anchor="middle">M.2</text>
+  <text x="590.0" y="227" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">small card shape:</text>
+  <text x="590.0" y="244" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">SATA or NVMe</text>
+</svg>
