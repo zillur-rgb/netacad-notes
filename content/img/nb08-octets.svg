@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="280" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">32 bits become 4 easy numbers</text>
+  <text x="360.0" y="266" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Each octet (8 bits) is written as a decimal number from 0 to 255, separated by dots.</text>
+  <rect x="30" y="70" width="150" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="105" y="96" fill="#4cc9f0" font-size="15" font-weight="400" text-anchor="middle">11010001</text>
+  <text x="105" y="130" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">octet 1 = 8 bits</text>
+  <line x1="105" y1="140" x2="105" y2="175" stroke="#4cc9f0" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="105" y="210" fill="#4cc9f0" font-size="28" font-weight="700" text-anchor="middle">209</text>
+  <text x="190" y="210" fill="#e8eef5" font-size="28" font-weight="700" text-anchor="middle">.</text>
+  <rect x="200" y="70" width="150" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="275" y="96" fill="#52b788" font-size="15" font-weight="400" text-anchor="middle">10100101</text>
+  <text x="275" y="130" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">octet 2 = 8 bits</text>
+  <line x1="275" y1="140" x2="275" y2="175" stroke="#52b788" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="275" y="210" fill="#52b788" font-size="28" font-weight="700" text-anchor="middle">165</text>
+  <text x="360" y="210" fill="#e8eef5" font-size="28" font-weight="700" text-anchor="middle">.</text>
+  <rect x="370" y="70" width="150" height="40" rx="5" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="445" y="96" fill="#f4a261" font-size="15" font-weight="400" text-anchor="middle">11001000</text>
+  <text x="445" y="130" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">octet 3 = 8 bits</text>
+  <line x1="445" y1="140" x2="445" y2="175" stroke="#f4a261" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="445" y="210" fill="#f4a261" font-size="28" font-weight="700" text-anchor="middle">200</text>
+  <text x="530" y="210" fill="#e8eef5" font-size="28" font-weight="700" text-anchor="middle">.</text>
+  <rect x="540" y="70" width="150" height="40" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="615" y="96" fill="#c77dff" font-size="15" font-weight="400" text-anchor="middle">00000001</text>
+  <text x="615" y="130" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">octet 4 = 8 bits</text>
+  <line x1="615" y1="140" x2="615" y2="175" stroke="#c77dff" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="615" y="210" fill="#c77dff" font-size="28" font-weight="700" text-anchor="middle">1</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="260" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">An IP address is like a postal address</text>
+  <text x="360.0" y="246" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Routers only look at the network part, like a post sorting centre looks only at the postcode.</text>
+  <rect x="40" y="65" width="300" height="130" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="190.0" y="95" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🏙️</text>
+  <text x="190.0" y="119" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">Network part</text>
+  <text x="190.0" y="137" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">= postcode + city</text>
+  <text x="190.0" y="154" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">"which area / network?"</text>
+  <text x="190.0" y="171" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">used by routers</text>
+  <rect x="380" y="65" width="300" height="130" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="530.0" y="95" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🏠</text>
+  <text x="530.0" y="119" fill="#52b788" font-size="15" font-weight="700" text-anchor="middle">Host part</text>
+  <text x="530.0" y="137" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">= street + house number</text>
+  <text x="530.0" y="154" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">"which device exactly?"</text>
+  <text x="530.0" y="171" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">used inside the network</text>
+</svg>

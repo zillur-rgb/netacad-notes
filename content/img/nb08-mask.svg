@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="280" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">The subnet mask splits network and host</text>
+  <text x="360.0" y="266" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">255 in the mask = network part. 0 = host part.</text>
+  <text x="40" y="95" fill="#8fa3b8" font-size="13" font-weight="400" text-anchor="start">IPv4 address</text>
+  <text x="40" y="155" fill="#8fa3b8" font-size="13" font-weight="400" text-anchor="start">Subnet mask</text>
+  <rect x="200" y="70" width="100" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="250" y="97" fill="#4cc9f0" font-size="18" font-weight="700" text-anchor="middle">192</text>
+  <rect x="200" y="130" width="100" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="250" y="157" fill="#4cc9f0" font-size="18" font-weight="400" text-anchor="middle">255</text>
+  <rect x="320" y="70" width="100" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="370" y="97" fill="#4cc9f0" font-size="18" font-weight="700" text-anchor="middle">168</text>
+  <rect x="320" y="130" width="100" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="370" y="157" fill="#4cc9f0" font-size="18" font-weight="400" text-anchor="middle">255</text>
+  <rect x="440" y="70" width="100" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="490" y="97" fill="#4cc9f0" font-size="18" font-weight="700" text-anchor="middle">5</text>
+  <rect x="440" y="130" width="100" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="490" y="157" fill="#4cc9f0" font-size="18" font-weight="400" text-anchor="middle">255</text>
+  <rect x="560" y="70" width="100" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="610" y="97" fill="#52b788" font-size="18" font-weight="700" text-anchor="middle">11</text>
+  <rect x="560" y="130" width="100" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="610" y="157" fill="#52b788" font-size="18" font-weight="400" text-anchor="middle">0</text>
+  <path d="M 200 195 L 200 205 L 540 205 L 540 195" stroke="#4cc9f0" stroke-width="2" fill="none"/>
+  <text x="370" y="228" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">network part: 192.168.5</text>
+  <path d="M 560 195 L 560 205 L 660 205 L 660 195" stroke="#52b788" stroke-width="2" fill="none"/>
+  <text x="610" y="228" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">host: 11</text>
+</svg>

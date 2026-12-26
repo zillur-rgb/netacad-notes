@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Same network part: direct. Different: via a router</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Two logical networks can even share one cable, but they still need a router to talk.</text>
+  <rect x="20" y="55" width="300" height="200" rx="10" fill="none" stroke="#4cc9f0" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="35" y="78" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="start">Network 192.168.5.0</text>
+  <rect x="400" y="55" width="300" height="200" rx="10" fill="none" stroke="#f4a261" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="415" y="78" fill="#f4a261" font-size="13" font-weight="700" text-anchor="start">Network 192.168.7.0</text>
+  <circle cx="90" cy="160" r="26" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="90" y="168" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="90" y="204" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">PC1</text>
+  <text x="90" y="220" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">.5.10</text>
+  <circle cx="250" cy="160" r="26" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="250" y="168" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🖨️</text>
+  <text x="250" y="204" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">Printer</text>
+  <text x="250" y="220" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">.5.20</text>
+  <line x1="120" y1="145" x2="220" y2="145" stroke="#4cc9f0" stroke-width="2" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <text x="170.0" y="139.0" fill="#4cc9f0" font-size="12" font-weight="400" text-anchor="middle">direct</text>
+  <circle cx="360" cy="210" r="26" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="360" y="218" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">📡</text>
+  <text x="360" y="254" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">Router</text>
+  <circle cx="560" cy="160" r="26" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="560" y="168" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🗄️</text>
+  <text x="560" y="204" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">Server</text>
+  <text x="560" y="220" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">.7.5</text>
+  <line x1="280" y1="168" x2="334" y2="200" stroke="#c77dff" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="390" y1="210" x2="530" y2="175" stroke="#c77dff" stroke-width="2" marker-end="url(#ah)"/>
+</svg>
