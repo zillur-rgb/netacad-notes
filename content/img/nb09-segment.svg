@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="350" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Routers split broadcast domains</text>
+  <text x="360.0" y="336" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">One big domain (400 users) → two subnets of 200. A broadcast stays in its own subnet.</text>
+  <text x="170" y="62" fill="#e76f51" font-size="14" font-weight="700" text-anchor="middle">Before: one domain</text>
+  <rect x="30" y="75" width="280" height="200" rx="10" fill="none" stroke="#e76f51" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="70" cy="115" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="135" cy="115" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="200" cy="115" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="265" cy="115" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="70" cy="175" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="135" cy="175" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="200" cy="175" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="265" cy="175" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="70" cy="235" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="135" cy="235" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="200" cy="235" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <circle cx="265" cy="235" r="14" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <text x="170" y="300" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">172.16.0.0/16 · 400 users</text>
+  <line x1="320" y1="175" x2="370" y2="175" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="540" y="62" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">After: two subnets</text>
+  <rect x="380" y="75" width="140" height="200" rx="10" fill="none" stroke="#52b788" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="560" y="75" width="140" height="200" rx="10" fill="none" stroke="#4cc9f0" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="415" cy="115" r="14" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <circle cx="595" cy="115" r="14" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <circle cx="485" cy="115" r="14" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <circle cx="665" cy="115" r="14" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <circle cx="415" cy="170" r="14" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <circle cx="595" cy="170" r="14" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <circle cx="485" cy="170" r="14" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <circle cx="665" cy="170" r="14" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <circle cx="415" cy="225" r="14" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <circle cx="595" cy="225" r="14" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <circle cx="485" cy="225" r="14" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <circle cx="665" cy="225" r="14" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <circle cx="540" cy="260" r="20" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="540" y="268" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">📡</text>
+  <text x="540" y="298" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle"></text>
+  <text x="450" y="300" fill="#52b788" font-size="12" font-weight="400" text-anchor="middle">172.16.0.0/24</text>
+  <text x="630" y="300" fill="#4cc9f0" font-size="12" font-weight="400" text-anchor="middle">172.16.1.0/24</text>
+</svg>

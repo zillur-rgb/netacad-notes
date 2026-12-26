@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="320" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Unicast, broadcast and multicast</text>
+  <text x="360.0" y="306" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Unicast = letter. Broadcast = loudspeaker. Multicast = mailing list.</text>
+  <text x="120" y="65" fill="#4cc9f0" font-size="16" font-weight="700" text-anchor="middle">Unicast</text>
+  <circle cx="120" cy="115" r="26" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="120" y="123" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="120" y="159" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle"></text>
+  <circle cx="45" cy="225" r="18" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="95" cy="225" r="18" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <line x1="120" y1="143" x2="95" y2="205" stroke="#4cc9f0" stroke-width="2" marker-end="url(#ah)"/>
+  <circle cx="145" cy="225" r="18" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="195" cy="225" r="18" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="120" y="268" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">one receiver</text>
+  <text x="360" y="65" fill="#f4a261" font-size="16" font-weight="700" text-anchor="middle">Broadcast</text>
+  <circle cx="360" cy="115" r="26" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="360" y="123" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="360" y="159" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle"></text>
+  <circle cx="285" cy="225" r="18" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <line x1="360" y1="143" x2="285" y2="205" stroke="#f4a261" stroke-width="2" marker-end="url(#ah)"/>
+  <circle cx="335" cy="225" r="18" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <line x1="360" y1="143" x2="335" y2="205" stroke="#f4a261" stroke-width="2" marker-end="url(#ah)"/>
+  <circle cx="385" cy="225" r="18" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <line x1="360" y1="143" x2="385" y2="205" stroke="#f4a261" stroke-width="2" marker-end="url(#ah)"/>
+  <circle cx="435" cy="225" r="18" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <line x1="360" y1="143" x2="435" y2="205" stroke="#f4a261" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="360" y="268" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">everyone in the LAN</text>
+  <text x="600" y="65" fill="#c77dff" font-size="16" font-weight="700" text-anchor="middle">Multicast</text>
+  <circle cx="600" cy="115" r="26" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="600" y="123" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="600" y="159" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle"></text>
+  <circle cx="525" cy="225" r="18" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <line x1="600" y1="143" x2="525" y2="205" stroke="#c77dff" stroke-width="2" marker-end="url(#ah)"/>
+  <circle cx="575" cy="225" r="18" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="625" cy="225" r="18" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <line x1="600" y1="143" x2="625" y2="205" stroke="#c77dff" stroke-width="2" marker-end="url(#ah)"/>
+  <circle cx="675" cy="225" r="18" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="600" y="268" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">only group members</text>
+</svg>

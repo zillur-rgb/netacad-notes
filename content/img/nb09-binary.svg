@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="250" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Reading 8 bits: add the values where there is a 1</text>
+  <text x="360.0" y="236" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">11000000 = 128 + 64 = 192. All eight 1s = 255. All 0s = 0.</text>
+  <text x="75" y="75" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">128</text>
+  <rect x="40" y="90" width="70" height="50" rx="6" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="75" y="123" fill="#4cc9f0" font-size="22" font-weight="700" text-anchor="middle">1</text>
+  <text x="157" y="75" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">64</text>
+  <rect x="122" y="90" width="70" height="50" rx="6" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="157" y="123" fill="#4cc9f0" font-size="22" font-weight="700" text-anchor="middle">1</text>
+  <text x="239" y="75" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">32</text>
+  <rect x="204" y="90" width="70" height="50" rx="6" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="239" y="123" fill="#8fa3b8" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <text x="321" y="75" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">16</text>
+  <rect x="286" y="90" width="70" height="50" rx="6" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="321" y="123" fill="#8fa3b8" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <text x="403" y="75" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">8</text>
+  <rect x="368" y="90" width="70" height="50" rx="6" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="403" y="123" fill="#8fa3b8" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <text x="485" y="75" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">4</text>
+  <rect x="450" y="90" width="70" height="50" rx="6" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="485" y="123" fill="#8fa3b8" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <text x="567" y="75" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">2</text>
+  <rect x="532" y="90" width="70" height="50" rx="6" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="567" y="123" fill="#8fa3b8" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <text x="649" y="75" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">1</text>
+  <rect x="614" y="90" width="70" height="50" rx="6" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="649" y="123" fill="#8fa3b8" font-size="22" font-weight="700" text-anchor="middle">0</text>
+  <text x="360" y="185" fill="#4cc9f0" font-size="20" font-weight="700" text-anchor="middle">128 + 64 = 192</text>
+</svg>

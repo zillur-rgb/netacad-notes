@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Special IPv4 addresses</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Network and broadcast addresses can't be given to a device.</text>
+  <rect x="15" y="60" width="162" height="190" rx="8" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="96" y="92" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">127.0.0.1</text>
+  <text x="96" y="118" fill="#e8eef5" font-size="13" font-weight="700" text-anchor="middle">Loopback</text>
+  <text x="96" y="150" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">"this device itself"</text>
+  <text x="96" y="168" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">ping 127.0.0.1 tests</text>
+  <text x="96" y="186" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">your own TCP/IP</text>
+  <rect x="191" y="60" width="162" height="190" rx="8" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="272" y="92" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">169.254.x.x</text>
+  <text x="272" y="118" fill="#e8eef5" font-size="13" font-weight="700" text-anchor="middle">Link-local / APIPA</text>
+  <text x="272" y="150" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">self-assigned when</text>
+  <text x="272" y="168" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">no DHCP answers;</text>
+  <text x="272" y="186" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">local only</text>
+  <rect x="367" y="60" width="162" height="190" rx="8" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="448" y="92" fill="#c77dff" font-size="15" font-weight="700" text-anchor="middle">x.x.x.0 (/24)</text>
+  <text x="448" y="118" fill="#e8eef5" font-size="13" font-weight="700" text-anchor="middle">Network address</text>
+  <text x="448" y="150" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">host bits all 0;</text>
+  <text x="448" y="168" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">names the network</text>
+  <rect x="543" y="60" width="162" height="190" rx="8" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="624" y="92" fill="#52b788" font-size="15" font-weight="700" text-anchor="middle">x.x.x.255 (/24)</text>
+  <text x="624" y="118" fill="#e8eef5" font-size="13" font-weight="700" text-anchor="middle">Broadcast address</text>
+  <text x="624" y="150" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">host bits all 1;</text>
+  <text x="624" y="168" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">to everyone</text>
+</svg>
