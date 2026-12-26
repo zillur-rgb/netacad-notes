@@ -57,3 +57,16 @@ window.ITS_ADD("its2m2", "IT Support Course 2", "Module 2: Troubleshooting Linux
   { level: "exam", q: "What does the shell do?", options: ["Stores files", "Reads your commands and passes them to the OS", "Shares CPU time between programs", "Encrypts the disk"], answer: 1, why: "Sharing CPU and memory is the kernel's job." },
   { level: "exam", q: "Ubuntu runs inside VirtualBox on a Windows PC. Which statement is right?", options: ["Ubuntu is the host", "Windows is the guest", "Windows is the host, Ubuntu the guest; VirtualBox is Type 2", "VirtualBox is a Type 1 hypervisor"], answer: 2, why: "Type 2 hypervisors run as an app on a host OS." }
 ]);
+
+window.ITS_ADD("its2m3", "IT Support Course 2", "Module 3: Troubleshooting Mobile Devices and Applications", [
+  { level: "easy", q: "Which radio is used for tap-to-pay?", options: ["GPS", "NFC", "Cellular", "Bluetooth"], answer: 1, why: "NFC works over a few centimetres." },
+  { level: "easy", q: "What does BYOD mean?", options: ["Back Up Your Data", "Bring Your Own Device", "Block Your Old Device", "Build Your Own Domain"], answer: 1, why: "Employees use their own device for work." },
+  { level: "easy", q: "Gmail is an example of…", options: ["IaaS", "PaaS", "SaaS", "a private cloud"], answer: 2, why: "Ready-made software used in the browser." },
+  { level: "tricky", q: "A phone is slow. What do you try first?", options: ["Factory reset", "Restart", "Replace the battery", "Root the phone"], answer: 1, why: "Cheapest and safest fix first." },
+  { level: "tricky", q: "Locator apps (Find My) can only help if…", options: ["the phone is off", "they were set up before and the phone is on and online", "the SIM card is removed", "MDM is not used"], answer: 1, why: "They need setup beforehand and a connection." },
+  { level: "tricky", q: "Laptops connect to a phone hotspot but can't browse. Check…", options: ["The hotspot password", "Mobile data signal and the hotspot data limit", "Screen rotation", "NFC"], answer: 1, why: "They are connected, so the password is fine." },
+  { level: "interview", q: "A flashlight app asks for your contacts. Best practice?", options: ["Allow, it's harmless", "Deny: it doesn't match the app's purpose", "Uninstall the OS", "Allow always"], answer: 1, why: "Grant only permissions that fit the app." },
+  { level: "interview", q: "A company phone with work data is stolen and can't be found. Which MDM action protects the data?", options: ["Enrolment", "Remote wipe", "Compliance report", "Hotspot off"], answer: 1, why: "Remote wipe erases (work) data from far away." },
+  { level: "exam", q: "Why set a backup PIN when using fingerprint unlock?", options: ["Fingerprints are easy to copy", "Biometrics can fail, e.g. dirty sensor", "The law requires it", "It saves battery"], answer: 1, why: "The PIN is the fallback." },
+  { level: "exam", q: "Which cloud provider is described as the market leader with the widest range of services?", options: ["Google Cloud", "Microsoft Azure", "AWS", "Dropbox"], answer: 2, why: "Amazon Web Services." }
+]);
