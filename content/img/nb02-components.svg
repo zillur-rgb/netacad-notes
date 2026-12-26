@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">The 3 kinds of network hardware</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Data starts at an end device, crosses intermediary devices over media, and ends at an end device.</text>
+  <rect x="20" y="65" width="210" height="170" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="125.0" y="95" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">💻</text>
+  <text x="125.0" y="119" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">End devices</text>
+  <text x="125.0" y="137" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">PCs, laptops, phones,</text>
+  <text x="125.0" y="154" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">printers, cameras,</text>
+  <text x="125.0" y="171" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">servers</text>
+  <text x="125.0" y="188" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">source or destination</text>
+  <rect x="255" y="65" width="210" height="170" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="360.0" y="95" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">📡</text>
+  <text x="360.0" y="119" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">Intermediary devices</text>
+  <text x="360.0" y="137" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">switches, routers,</text>
+  <text x="360.0" y="154" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">wireless routers,</text>
+  <text x="360.0" y="171" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">firewalls</text>
+  <text x="360.0" y="188" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">connect and forward</text>
+  <rect x="490" y="65" width="210" height="170" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="595.0" y="95" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🔌</text>
+  <text x="595.0" y="119" fill="#c77dff" font-size="14" font-weight="700" text-anchor="middle">Network media</text>
+  <text x="595.0" y="137" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">copper cable, fiber,</text>
+  <text x="595.0" y="154" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">wireless (radio)</text>
+  <text x="595.0" y="171" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle"></text>
+  <text x="595.0" y="188" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">carry the signal</text>
+</svg>

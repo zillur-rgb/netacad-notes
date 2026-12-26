@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="320" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Ways to get internet at home</text>
+  <text x="360.0" y="306" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">The best choice depends on where you live and which providers are there.</text>
+  <rect x="20" y="60" width="210" height="100" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="125.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">📺</text>
+  <text x="125.0" y="114" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">Cable</text>
+  <text x="125.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">TV coax cable,</text>
+  <text x="125.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">always on, fast</text>
+  <rect x="250" y="60" width="210" height="100" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="355.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">☎️</text>
+  <text x="355.0" y="114" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">DSL</text>
+  <text x="355.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">phone line, slower</text>
+  <text x="355.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">far from exchange</text>
+  <rect x="480" y="60" width="210" height="100" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="585.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">💡</text>
+  <text x="585.0" y="114" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">Fiber</text>
+  <text x="585.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">fastest, cities,</text>
+  <text x="585.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">internet+TV+phone</text>
+  <rect x="20" y="175" width="210" height="100" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="125.0" y="205" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">📱</text>
+  <text x="125.0" y="229" fill="#c77dff" font-size="14" font-weight="700" text-anchor="middle">Cellular</text>
+  <text x="125.0" y="247" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">mobile network,</text>
+  <text x="125.0" y="264" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">data is metered</text>
+  <rect x="250" y="175" width="210" height="100" rx="10" fill="#0d1b2a" stroke="#ffd166" stroke-width="2"/>
+  <text x="355.0" y="205" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🛰️</text>
+  <text x="355.0" y="229" fill="#ffd166" font-size="14" font-weight="700" text-anchor="middle">Satellite</text>
+  <text x="355.0" y="247" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">remote places,</text>
+  <text x="355.0" y="264" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">needs clear sky</text>
+  <rect x="480" y="175" width="210" height="100" rx="10" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="585.0" y="205" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">📞</text>
+  <text x="585.0" y="229" fill="#e76f51" font-size="14" font-weight="700" text-anchor="middle">Dial-up</text>
+  <text x="585.0" y="247" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">very slow,</text>
+  <text x="585.0" y="264" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">last resort</text>
+</svg>
