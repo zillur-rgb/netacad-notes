@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="330" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Check the IP settings on any device</text>
+  <text x="360.0" y="316" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">ping and traceroute work on all desktops (Windows: tracert). Firewalls may block ping.</text>
+  <rect x="30" y="62" width="660" height="40" rx="6" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="48" y="89" fill="#e8eef5" font-size="16" font-weight="400" text-anchor="start">🪟</text>
+  <text x="85" y="88" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="start">Windows</text>
+  <text x="190" y="88" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">ipconfig  ·  ipconfig /all</text>
+  <rect x="30" y="110" width="660" height="40" rx="6" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="48" y="137" fill="#e8eef5" font-size="16" font-weight="400" text-anchor="start">🐧</text>
+  <text x="85" y="136" fill="#52b788" font-size="14" font-weight="700" text-anchor="start">Linux</text>
+  <text x="190" y="136" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">ip address  ·  ifconfig  ·  nc -z -v host 443</text>
+  <rect x="30" y="158" width="660" height="40" rx="6" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="48" y="185" fill="#e8eef5" font-size="16" font-weight="400" text-anchor="start">🍎</text>
+  <text x="85" y="184" fill="#f4a261" font-size="14" font-weight="700" text-anchor="start">macOS</text>
+  <text x="190" y="184" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">ifconfig en0  ·  networksetup -getinfo Wi-Fi</text>
+  <rect x="30" y="206" width="660" height="40" rx="6" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="48" y="233" fill="#e8eef5" font-size="16" font-weight="400" text-anchor="start">📱</text>
+  <text x="85" y="232" fill="#c77dff" font-size="14" font-weight="700" text-anchor="start">iOS</text>
+  <text x="190" y="232" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">Settings › Wi-Fi › ⓘ next to the network</text>
+  <rect x="30" y="254" width="660" height="40" rx="6" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="48" y="281" fill="#e8eef5" font-size="16" font-weight="400" text-anchor="start">🤖</text>
+  <text x="85" y="280" fill="#e76f51" font-size="14" font-weight="700" text-anchor="start">Android</text>
+  <text x="190" y="280" fill="#e8eef5" font-size="13" font-weight="400" text-anchor="start">Settings › About phone › Status</text>
+</svg>
