@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Inside the three cables</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Twisted pair: twists cancel interference. Coax: shield blocks it. Fiber: light, so no electrical interference at all.</text>
+  <text x="120" y="65" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">Twisted pair</text>
+  <circle cx="120" cy="160" r="75" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="85" cy="135" r="10" fill="#f4a261" stroke="#f4a261" stroke-width="2"/>
+  <circle cx="105" cy="135" r="10" fill="#e8eef5" stroke="#e8eef5" stroke-width="2"/>
+  <circle cx="135" cy="135" r="10" fill="#52b788" stroke="#52b788" stroke-width="2"/>
+  <circle cx="155" cy="135" r="10" fill="#e8eef5" stroke="#e8eef5" stroke-width="2"/>
+  <circle cx="85" cy="185" r="10" fill="#4cc9f0" stroke="#4cc9f0" stroke-width="2"/>
+  <circle cx="105" cy="185" r="10" fill="#e8eef5" stroke="#e8eef5" stroke-width="2"/>
+  <circle cx="135" cy="185" r="10" fill="#a07850" stroke="#a07850" stroke-width="2"/>
+  <circle cx="155" cy="185" r="10" fill="#e8eef5" stroke="#e8eef5" stroke-width="2"/>
+  <text x="120" y="255" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">4 colour-coded pairs</text>
+  <text x="360" y="65" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">Coaxial</text>
+  <circle cx="360" cy="160" r="75" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="360" cy="160" r="60" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <circle cx="360" cy="160" r="45" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="360" cy="160" r="12" fill="#f4a261" stroke="#f4a261" stroke-width="2"/>
+  <text x="360" y="255" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">copper core · insulation · shield · jacket</text>
+  <text x="600" y="65" fill="#52b788" font-size="15" font-weight="700" text-anchor="middle">Fiber-optic</text>
+  <circle cx="600" cy="160" r="75" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <circle cx="600" cy="160" r="40" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <circle cx="600" cy="160" r="10" fill="#52b788" stroke="#52b788" stroke-width="2"/>
+  <text x="600" y="255" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">glass core as thin as a hair</text>
+</svg>
