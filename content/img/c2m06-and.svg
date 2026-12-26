@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="370" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Logical AND finds the network address</text>
+  <text x="360.0" y="356" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">1 AND 1 = 1, everything else = 0. Example: 192.168.10.130 /26 → network 192.168.10.128.</text>
+  <text x="40" y="75" fill="#f4a261" font-size="14" font-weight="700" text-anchor="start">AND rules:  1·1=1   1·0=0   0·1=0   0·0=0</text>
+  <text x="40" y="136" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="start">IP  .130</text>
+  <rect x="250" y="110" width="40" height="40" rx="5" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="270" y="137" fill="#4cc9f0" font-size="17" font-weight="700" text-anchor="middle">1</text>
+  <rect x="296" y="110" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="316" y="137" fill="#4cc9f0" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="342" y="110" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="362" y="137" fill="#4cc9f0" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="388" y="110" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="408" y="137" fill="#4cc9f0" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="434" y="110" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="454" y="137" fill="#4cc9f0" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="480" y="110" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="500" y="137" fill="#4cc9f0" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="526" y="110" width="40" height="40" rx="5" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="546" y="137" fill="#4cc9f0" font-size="17" font-weight="700" text-anchor="middle">1</text>
+  <rect x="572" y="110" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="592" y="137" fill="#4cc9f0" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <text x="40" y="196" fill="#c77dff" font-size="14" font-weight="700" text-anchor="start">Mask .192 (/26)</text>
+  <rect x="250" y="170" width="40" height="40" rx="5" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="270" y="197" fill="#c77dff" font-size="17" font-weight="700" text-anchor="middle">1</text>
+  <rect x="296" y="170" width="40" height="40" rx="5" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="316" y="197" fill="#c77dff" font-size="17" font-weight="700" text-anchor="middle">1</text>
+  <rect x="342" y="170" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="362" y="197" fill="#c77dff" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="388" y="170" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="408" y="197" fill="#c77dff" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="434" y="170" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="454" y="197" fill="#c77dff" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="480" y="170" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="500" y="197" fill="#c77dff" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="526" y="170" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="546" y="197" fill="#c77dff" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="572" y="170" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="592" y="197" fill="#c77dff" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <line x1="240" y1="220" x2="620" y2="220" stroke="#e8eef5" stroke-width="2"/>
+  <text x="40" y="256" fill="#52b788" font-size="14" font-weight="700" text-anchor="start">Result</text>
+  <rect x="250" y="230" width="40" height="40" rx="5" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <text x="270" y="257" fill="#52b788" font-size="17" font-weight="700" text-anchor="middle">1</text>
+  <rect x="296" y="230" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="316" y="257" fill="#52b788" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="342" y="230" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="362" y="257" fill="#52b788" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="388" y="230" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="408" y="257" fill="#52b788" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="434" y="230" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="454" y="257" fill="#52b788" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="480" y="230" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="500" y="257" fill="#52b788" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="526" y="230" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="546" y="257" fill="#52b788" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <rect x="572" y="230" width="40" height="40" rx="5" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="592" y="257" fill="#52b788" font-size="17" font-weight="700" text-anchor="middle">0</text>
+  <text x="625" y="257" fill="#52b788" font-size="18" font-weight="700" text-anchor="start">= 128</text>
+  <text x="40" y="320" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="start">first three octets: 255 keeps 192.168.10 unchanged</text>
+</svg>

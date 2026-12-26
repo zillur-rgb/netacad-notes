@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="280" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Same network address? Then talk directly</text>
+  <text x="360.0" y="266" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Different network address → the packet goes to the default gateway.</text>
+  <rect x="40" y="70" width="220" height="38" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="150" y="94" fill="#4cc9f0" font-size="14" font-weight="400" text-anchor="middle">192.168.10.10 /24</text>
+  <line x1="265" y1="89" x2="330" y2="89" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="297.5" y="83.0" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">AND</text>
+  <rect x="335" y="70" width="180" height="38" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="425" y="94" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">192.168.10.0</text>
+  <rect x="40" y="125" width="220" height="38" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="150" y="149" fill="#4cc9f0" font-size="14" font-weight="400" text-anchor="middle">192.168.10.77 /24</text>
+  <line x1="265" y1="144" x2="330" y2="144" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="297.5" y="138.0" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">AND</text>
+  <rect x="335" y="125" width="180" height="38" rx="5" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="425" y="149" fill="#4cc9f0" font-size="14" font-weight="700" text-anchor="middle">192.168.10.0</text>
+  <rect x="40" y="180" width="220" height="38" rx="5" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="150" y="204" fill="#f4a261" font-size="14" font-weight="400" text-anchor="middle">192.168.20.5 /24</text>
+  <line x1="265" y1="199" x2="330" y2="199" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="297.5" y="193.0" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">AND</text>
+  <rect x="335" y="180" width="180" height="38" rx="5" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="425" y="204" fill="#f4a261" font-size="14" font-weight="700" text-anchor="middle">192.168.20.0</text>
+  <text x="540" y="105" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="start">same → direct</text>
+  <text x="540" y="214" fill="#f4a261" font-size="13" font-weight="700" text-anchor="start">different → router</text>
+</svg>
