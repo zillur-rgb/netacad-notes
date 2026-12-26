@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="440" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">The router checks its routing table</text>
+  <text x="360.0" y="426" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">No match and no default route → the packet is dropped.</text>
+  <circle cx="80" cy="190" r="26" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="80" y="198" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💻</text>
+  <text x="80" y="234" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">PC</text>
+  <text x="80" y="250" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">10.1.1.10</text>
+  <circle cx="300" cy="190" r="26" fill="#1f3a57" stroke="#c77dff" stroke-width="2"/>
+  <text x="300" y="198" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">📡</text>
+  <text x="300" y="234" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">R1</text>
+  <text x="255" y="175" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="start">G0/0</text>
+  <text x="318" y="150" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="start">G0/1</text>
+  <text x="318" y="245" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="start">S0/0</text>
+  <line x1="110" y1="190" x2="270" y2="190" stroke="#4cc9f0" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="190.0" y="182.0" fill="#4cc9f0" font-size="12" font-weight="400" text-anchor="middle">dest 10.2.2.5</text>
+  <circle cx="560" cy="110" r="26" fill="#1f3a57" stroke="#52b788" stroke-width="2"/>
+  <text x="560" y="118" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🖥️</text>
+  <text x="560" y="154" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">Network 10.2.2.0</text>
+  <line x1="325" y1="172" x2="530" y2="115" stroke="#52b788" stroke-width="2" marker-end="url(#ah)"/>
+  <circle cx="560" cy="255" r="26" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="560" y="263" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🌐</text>
+  <text x="560" y="299" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">ISP router</text>
+  <text x="560" y="315" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">everything else</text>
+  <line x1="325" y1="208" x2="530" y2="250" stroke="#f4a261" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+  <rect x="130" y="330" width="460" height="70" rx="6" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="150" y="352" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="start">10.1.1.0/24</text>
+  <text x="280" y="352" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="start">G0/0</text>
+  <text x="350" y="352" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="start">directly connected</text>
+  <text x="150" y="370" fill="#52b788" font-size="12" font-weight="400" text-anchor="start">10.2.2.0/24</text>
+  <text x="280" y="370" fill="#52b788" font-size="12" font-weight="400" text-anchor="start">G0/1</text>
+  <text x="350" y="370" fill="#52b788" font-size="12" font-weight="400" text-anchor="start">← match! forward here</text>
+  <text x="150" y="388" fill="#f4a261" font-size="12" font-weight="400" text-anchor="start">0.0.0.0/0</text>
+  <text x="280" y="388" fill="#f4a261" font-size="12" font-weight="400" text-anchor="start">S0/0</text>
+  <text x="350" y="388" fill="#f4a261" font-size="12" font-weight="400" text-anchor="start">default route (fallback)</text>
+</svg>
