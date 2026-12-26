@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">The router is the boundary: inside and outside</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Private inside addresses are not routable, so the internet can't reach them directly: a safety bonus.</text>
+  <rect x="20" y="60" width="270" height="180" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="155.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🏠</text>
+  <text x="155.0" y="114" fill="#52b788" font-size="15" font-weight="700" text-anchor="middle">Inside (internal)</text>
+  <text x="155.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">private addresses</text>
+  <text x="155.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">router hands them out (DHCP)</text>
+  <text x="155.0" y="166" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">router's inside IP is often</text>
+  <text x="155.0" y="183" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">the FIRST host address, e.g. .1</text>
+  <circle cx="360" cy="150" r="26" fill="#1f3a57" stroke="#f4a261" stroke-width="2"/>
+  <text x="360" y="158" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">📡</text>
+  <text x="360" y="194" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">Wireless router</text>
+  <text x="360" y="210" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="middle">NAT</text>
+  <rect x="430" y="60" width="270" height="180" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="565.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🌐</text>
+  <text x="565.0" y="114" fill="#c77dff" font-size="15" font-weight="700" text-anchor="middle">Outside (external)</text>
+  <text x="565.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">internet</text>
+  <text x="565.0" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">router gets a PUBLIC address</text>
+  <text x="565.0" y="166" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">from the ISP (as DHCP client)</text>
+</svg>
