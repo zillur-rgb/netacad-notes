@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="330" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">From a user's call to a closed ticket</text>
+  <text x="360.0" y="316" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Every request is tracked in the ticketing system until it is solved.</text>
+  <circle cx="55" cy="62" r="17" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="55" y="70" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">🌐</text>
+  <text x="55" y="97" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">form</text>
+  <line x1="76" y1="62" x2="140" y2="150" stroke="#8fa3b8" stroke-width="1" marker-end="url(#ah)"/>
+  <circle cx="55" cy="126" r="17" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="55" y="134" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">💬</text>
+  <text x="55" y="161" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">chat</text>
+  <line x1="76" y1="126" x2="140" y2="150" stroke="#8fa3b8" stroke-width="1" marker-end="url(#ah)"/>
+  <circle cx="55" cy="190" r="17" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="55" y="198" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">📞</text>
+  <text x="55" y="225" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">phone</text>
+  <line x1="76" y1="190" x2="140" y2="150" stroke="#8fa3b8" stroke-width="1" marker-end="url(#ah)"/>
+  <circle cx="55" cy="254" r="17" fill="#1f3a57" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="55" y="262" fill="#e8eef5" font-size="22" font-weight="400" text-anchor="middle">📥</text>
+  <text x="55" y="289" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">email</text>
+  <line x1="76" y1="254" x2="140" y2="150" stroke="#8fa3b8" stroke-width="1" marker-end="url(#ah)"/>
+  <rect x="145" y="90" width="128" height="120" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="209.0" y="120" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🎫</text>
+  <text x="209.0" y="144" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">Ticket</text>
+  <text x="209.0" y="162" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">record of</text>
+  <text x="209.0" y="179" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">the problem</text>
+  <line x1="275" y1="150" x2="286" y2="150" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="288" y="90" width="128" height="120" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="352.0" y="120" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">📋</text>
+  <text x="352.0" y="144" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">Queue</text>
+  <text x="352.0" y="162" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">prioritise by</text>
+  <text x="352.0" y="179" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">urgency + impact</text>
+  <line x1="418" y1="150" x2="429" y2="150" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="431" y="90" width="128" height="120" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="495.0" y="120" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🛠️</text>
+  <text x="495.0" y="144" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">Work on it</text>
+  <text x="495.0" y="162" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">solve, or</text>
+  <text x="495.0" y="179" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">escalate</text>
+  <line x1="561" y1="150" x2="572" y2="150" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="574" y="90" width="128" height="120" rx="10" fill="#0d1b2a" stroke="#ffd166" stroke-width="2"/>
+  <text x="638.0" y="120" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">✅</text>
+  <text x="638.0" y="144" fill="#ffd166" font-size="13" font-weight="700" text-anchor="middle">Close</text>
+  <text x="638.0" y="162" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">document the</text>
+  <text x="638.0" y="179" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">solution</text>
+</svg>

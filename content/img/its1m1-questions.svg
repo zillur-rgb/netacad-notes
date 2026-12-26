@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">First open questions, then closed ones</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Then summarise in your own words: "Let me see if I understand…"</text>
+  <path d="M 60 70 L 660 70 L 460 240 L 260 240 Z" stroke="#8fa3b8" stroke-width="2" fill="none"/>
+  <text x="360" y="100" fill="#4cc9f0" font-size="15" font-weight="700" text-anchor="middle">Open questions: the whole story</text>
+  <text x="360" y="122" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">"What happened when you tried to open the file?"</text>
+  <text x="360" y="175" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">Closed questions: exact facts</text>
+  <text x="360" y="197" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">"Is the computer on?" "Since today?"</text>
+  <text x="360" y="265" fill="#52b788" font-size="14" font-weight="700" text-anchor="middle">→ the real problem</text>
+</svg>

@@ -1,0 +1,20 @@
+// IT Support Specialist path. Notes come from content/md/itsXmY.md.
+// Quiz questions are written in my own words: about 3 easy, the rest tricky, interview or exam style.
+(function () {
+  const M = window.STUDY_DATA.modules;
+  const add = (id, group, title, quiz) => M.push({ id, group, title, notes: [], quiz });
+  window.ITS_ADD = add;
+})();
+
+window.ITS_ADD("its1m1", "IT Support Course 1", "Module 1: Customer Service in IT Support", [
+  { level: "easy", q: "What is a help desk ticket?", options: ["A bill for IT work", "A record of one support request, tracked until solved", "A login for the portal", "A type of virus"], answer: 1, why: "The ticket follows the problem from start to close." },
+  { level: "easy", q: "Which is an open-ended question?", options: ["Is the PC on?", "Did it work yesterday?", "What happened when you opened the file?", "Is the cable plugged in?"], answer: 2, why: "Open questions let the user tell the story." },
+  { level: "easy", q: "What does SLA stand for?", options: ["System Level Access", "Service Level Agreement", "Support Line Admin", "Secure Login Account"], answer: 1, why: "A promise about response and resolution times." },
+  { level: "tricky", q: "Two tickets: one user forgot a password; the whole finance team can't reach the accounting system. Which goes first?", options: ["The password, it's faster", "The finance team: higher impact", "The one that came first", "Both at the same time"], answer: 1, why: "Prioritise by urgency AND impact, not by arrival." },
+  { level: "tricky", q: "'Average time to first response' is…", options: ["an SLA", "a KPI", "an escalation", "a queue"], answer: 1, why: "It measures performance. The SLA is the promise it is compared against." },
+  { level: "tricky", q: "In Know–Relate–Understand, what happens in 'Understand'?", options: ["You fix it immediately", "You confirm the problem before fixing it", "You escalate", "You close the ticket"], answer: 1, why: "Confirm first, so you don't fix the wrong thing." },
+  { level: "interview", q: "A user is shouting at you on the phone. Best response?", options: ["Shout back", "Hang up", "Stay calm, listen, show empathy, focus on the problem", "Transfer them immediately"], answer: 2, why: "Don't take it personally; active listening calms the call." },
+  { level: "interview", q: "Why write down troubleshooting steps that did NOT work?", options: ["It isn't needed", "So nobody repeats them and the team learns", "To blame the user", "Only for the SLA"], answer: 1, why: "Notes become the team's knowledge base." },
+  { level: "exam", q: "Which ticketing feature lets users solve simple problems themselves?", options: ["Reporting", "Knowledge base", "Escalation", "Dashboard"], answer: 1, why: "Self-service articles reduce tickets." },
+  { level: "exam", q: "What is the main role of AI in a ticketing system?", options: ["Replace technicians", "Automate routine tasks like sorting and draft replies", "Delete old tickets", "Set SLAs"], answer: 1, why: "AI supports people; humans handle harder problems." }
+]);

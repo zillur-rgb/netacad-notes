@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="400" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Prioritise by urgency and impact</text>
+  <text x="360.0" y="386" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Example SLA: high priority = response in 30 min, fix in 2 h. Low = response in 24 h, fix in 48 h.</text>
+  <text x="380" y="62" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">IMPACT (how many people / how much business) →</text>
+  <text x="70" y="215" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">URGENCY</text>
+  <text x="70" y="232" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">(how fast?) ↑</text>
+  <rect x="140" y="80" width="270" height="130" rx="8" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="275" y="135" fill="#f4a261" font-size="20" font-weight="700" text-anchor="middle">Medium</text>
+  <text x="275" y="162" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">one user can't work</text>
+  <rect x="420" y="80" width="270" height="130" rx="8" fill="#1f3a57" stroke="#e76f51" stroke-width="2"/>
+  <text x="555" y="135" fill="#e76f51" font-size="20" font-weight="700" text-anchor="middle">HIGH</text>
+  <text x="555" y="162" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">server down, whole team stuck</text>
+  <rect x="140" y="220" width="270" height="130" rx="8" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="275" y="275" fill="#52b788" font-size="20" font-weight="700" text-anchor="middle">Low</text>
+  <text x="275" y="302" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">one user asks how to…</text>
+  <rect x="420" y="220" width="270" height="130" rx="8" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="555" y="275" fill="#f4a261" font-size="20" font-weight="700" text-anchor="middle">Medium</text>
+  <text x="555" y="302" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">many users, small annoyance</text>
+  <text x="130" y="140" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="end">high</text>
+  <text x="130" y="285" fill="#8fa3b8" font-size="11" font-weight="400" text-anchor="end">low</text>
+</svg>

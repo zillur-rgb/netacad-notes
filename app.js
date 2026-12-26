@@ -14,6 +14,8 @@
   };
   for (let i = 1; i <= 12; i++) { const id = "c2m" + String(i).padStart(2, "0"); MD[id] = id + ".md"; }
   for (let i = 1; i <= 7; i++) { const id = "c3m" + String(i).padStart(2, "0"); MD[id] = id + ".md"; }
+  // IT Support Specialist path: its<course>m<module>, e.g. its2m3.
+  [[1, 2], [2, 3], [3, 3], [4, 2]].forEach(([c, n]) => { for (let i = 1; i <= n; i++) MD["its" + c + "m" + i] = "its" + c + "m" + i + ".md"; });
   const LEVEL_LABEL = { easy: "Easy", tricky: "Tricky", interview: "Interview", exam: "Exam-style" };
 
   function load() {
@@ -198,29 +200,44 @@
     ]);
   }
 
-  // Network Technician path: four courses. Each module belongs to one course by its id.
-  const COURSES = [
-    { name: "Course 1: Networking Basics", match: (m) => /^nb\d/.test(m.id) },
-    { name: "Course 2: Networking Devices and Initial Configuration", match: (m) => /^c2m/.test(m.id) },
-    { name: "Course 3: Network Addressing and Basic Troubleshooting", match: (m) => /^c3m/.test(m.id) },
-    { name: "Course 4: Network Support and Security", match: (m) => /^m\d+$/.test(m.id) }
+  // Two learning paths, each with four courses. Each module belongs to one course by its id.
+  const PATHS = [
+    { name: "Network Technician", courses: [
+      { name: "Course 1: Networking Basics", match: (m) => /^nb\d/.test(m.id) },
+      { name: "Course 2: Networking Devices and Initial Configuration", match: (m) => /^c2m/.test(m.id) },
+      { name: "Course 3: Network Addressing and Basic Troubleshooting", match: (m) => /^c3m/.test(m.id) },
+      { name: "Course 4: Network Support and Security", match: (m) => /^m\d+$/.test(m.id) }
+    ] },
+    { name: "IT Support Specialist", courses: [
+      { name: "Course 1: IT Customer Support Basics", match: (m) => /^its1m/.test(m.id) },
+      { name: "Course 2: Operating Systems Support", match: (m) => /^its2m/.test(m.id) },
+      { name: "Course 3: Security and Connectivity Support", match: (m) => /^its3m/.test(m.id) },
+      { name: "Course 4: Hardware and Upgrade Support", match: (m) => /^its4m/.test(m.id) }
+    ] }
   ];
 
   function home() {
     location.hash = "";
-    setHeader("Network Technician", false);
-    const items = [el("p", { class: "muted", text: "Network Technician path · 4 courses" })];
+    const pi = state.path || 0;
+    const path = PATHS[pi];
+    setHeader(path.name, false);
+    // Path switcher: two buttons at the top. The app remembers the last one.
+    const switcher = el("nav", { class: "tabs" }, PATHS.map((p, i) =>
+      el("button", { class: i === pi ? "tab active" : "tab", text: p.name, onclick: () => { state.path = i; save(state); home(); } })
+    ));
+    const items = [switcher, el("p", { class: "muted", text: path.name + " path · " + path.courses.length + " courses" })];
     // Each course is a collapsible section. Closed by default; the app remembers which ones you opened.
     const open = state.openCourses || (state.openCourses = {});
-    COURSES.forEach((course, ci) => {
+    path.courses.forEach((course, ci) => {
+      const key = pi + "-" + ci;
       const mods = data.modules.filter(course.match).sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
       const summary = el("summary", {}, [
         el("span", { class: "course-name", text: course.name }),
         el("span", { class: "muted course-count", text: mods.length + " modules" })
       ]);
       const box = el("details", { class: "course" }, [summary, ...mods.map(moduleCard)]);
-      if (open[ci]) box.open = true;
-      box.addEventListener("toggle", () => { open[ci] = box.open; save(state); });
+      if (open[key] || (pi === 0 && open[ci])) box.open = true;
+      box.addEventListener("toggle", () => { open[key] = box.open; save(state); });
       items.push(box);
     });
     app.replaceChildren(...items);
