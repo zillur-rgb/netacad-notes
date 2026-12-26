@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="300" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Ethernet lives in Layer 1 and Layer 2</text>
+  <text x="360.0" y="286" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">LLC talks upward to IPv4/IPv6. MAC builds the frame and gets onto the cable.</text>
+  <rect x="60" y="60" width="600" height="40" rx="5" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="360" y="86" fill="#8fa3b8" font-size="13" font-weight="400" text-anchor="middle">Network layer: IPv4, IPv6</text>
+  <rect x="60" y="115" width="600" height="100" rx="8" fill="none" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="75" y="135" fill="#4cc9f0" font-size="12" font-weight="700" text-anchor="start">Layer 2: Data Link</text>
+  <rect x="80" y="145" width="560" height="28" rx="4" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="360" y="164" fill="#52b788" font-size="13" font-weight="400" text-anchor="middle">LLC sublayer: which upper protocol is inside?</text>
+  <rect x="80" y="180" width="560" height="28" rx="4" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="360" y="199" fill="#f4a261" font-size="13" font-weight="400" text-anchor="middle">MAC sublayer: build the frame, access the media</text>
+  <rect x="60" y="225" width="600" height="40" rx="5" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="360" y="251" fill="#c77dff" font-size="13" font-weight="400" text-anchor="middle">Layer 1: Physical (signals on copper, fiber)</text>
+</svg>
