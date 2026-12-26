@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="290" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Windows accessibility: three groups</text>
+  <text x="360.0" y="276" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Settings › Accessibility. Know WHERE the tools are, not every option.</text>
+  <rect x="20" y="60" width="215" height="175" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="127.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">👁️</text>
+  <text x="127.5" y="114" fill="#4cc9f0" font-size="16" font-weight="700" text-anchor="middle">Vision</text>
+  <text x="127.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">text size, pointer,</text>
+  <text x="127.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Magnifier, colour</text>
+  <text x="127.5" y="166" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">filters, contrast,</text>
+  <text x="127.5" y="183" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Narrator (reads aloud)</text>
+  <rect x="253" y="60" width="215" height="175" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="360.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">👂</text>
+  <text x="360.5" y="114" fill="#52b788" font-size="16" font-weight="700" text-anchor="middle">Hearing</text>
+  <text x="360.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">audio settings,</text>
+  <text x="360.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">visual alerts, captions,</text>
+  <text x="360.5" y="166" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Mono audio (one</text>
+  <text x="360.5" y="183" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">earbud hears both)</text>
+  <rect x="486" y="60" width="215" height="175" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="593.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">✋</text>
+  <text x="593.5" y="114" fill="#f4a261" font-size="16" font-weight="700" text-anchor="middle">Interaction</text>
+  <text x="593.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">On-Screen Keyboard</text>
+  <text x="593.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">(Win+Ctrl+O),</text>
+  <text x="593.5" y="166" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">touch keyboard,</text>
+  <text x="593.5" y="183" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">touchpad gestures</text>
+</svg>

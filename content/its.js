@@ -31,3 +31,16 @@ window.ITS_ADD("its1m2", "IT Support Course 1", "Module 2: Processes and Tools f
   { level: "exam", q: "A user's emails don't sync. Which settings belong to the email server configuration?", options: ["DHCP and DNS", "IMAP, POP and SMTP", "HTTP and FTP", "SSH and Telnet"], answer: 1, why: "IMAP/POP fetch mail, SMTP sends." },
   { level: "exam", q: "An installer from a third-party website says 'Corrupt Installation File'. Best fix?", options: ["Disable antivirus and retry", "Download it from the official source", "Rename the file", "Reinstall Windows"], answer: 1, why: "Official sources are safer and less likely to be corrupt." }
 ]);
+
+window.ITS_ADD("its2m1", "IT Support Course 2", "Module 1: Troubleshooting the Windows Operating System", [
+  { level: "easy", q: "Which shortcut opens Task Manager directly?", options: ["Ctrl + Alt + T", "Ctrl + Shift + Esc", "Win + R", "Alt + F4"], answer: 1, why: "Ctrl + Shift + Esc opens it at once." },
+  { level: "easy", q: "What does BitLocker do?", options: ["Speeds up boot", "Encrypts the whole drive", "Backs up to the cloud", "Blocks websites"], answer: 1, why: "Full-disk encryption; BitLocker To Go for USB sticks." },
+  { level: "easy", q: "How much free storage does a Google account include?", options: ["2 GB", "5 GB", "15 GB", "1 TB"], answer: 2, why: "Shared across Google services. Dropbox Basic has 2 GB." },
+  { level: "tricky", q: "A printer stopped working right after a driver update. Best first fix?", options: ["Reinstall Windows", "Roll Back Driver in Device Manager", "Replace the printer", "Clear the browser cache"], answer: 1, why: "Device Manager › Properties › Driver › Roll Back Driver." },
+  { level: "tricky", q: "A user hears only half of a song with one earbud. Which setting helps?", options: ["Narrator", "Mono audio", "Magnifier", "Captions"], answer: 1, why: "Mono plays both channels in each speaker." },
+  { level: "tricky", q: "A PC crashes normally but runs fine in Safe Mode. Most likely cause?", options: ["Broken monitor", "Third-party driver or program", "Wrong time zone", "Full recycle bin"], answer: 1, why: "Safe Mode loads no third-party drivers or extra services." },
+  { level: "interview", q: "Web pages on one site show old content and errors, other sites are fine. What do you try?", options: ["Replace the network card", "Clear the browser cache", "Reinstall Windows", "Change the boot order"], answer: 1, why: "Old or broken cached files cause page errors." },
+  { level: "exam", q: "What are monthly Microsoft security and reliability fixes called?", options: ["Feature updates", "Quality updates (Patch Tuesday)", "Optional updates", "Firmware updates"], answer: 1, why: "Released on the second Tuesday of the month." },
+  { level: "exam", q: "Which is a typical advantage of UEFI over BIOS?", options: ["16-bit and text only", "Supports large drives and better security", "Only works with floppy disks", "No boot order"], answer: 1, why: "UEFI is 64-bit, graphical, supports large drives and Secure Boot." },
+  { level: "exam", q: "You must install Windows from a USB stick but the PC boots from the hard drive. What do you change?", options: ["Power mode", "Boot order in BIOS/UEFI", "Display scaling", "BitLocker"], answer: 1, why: "Move the USB drive to the top of the boot order." }
+]);
