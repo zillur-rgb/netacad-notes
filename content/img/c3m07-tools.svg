@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="290" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Four command-line tools and their question</text>
+  <text x="360.0" y="276" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">All run in the Windows Command Prompt (traceroute on macOS/Linux).</text>
+  <rect x="20" y="60" width="160" height="180" rx="8" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="100" y="95" fill="#4cc9f0" font-size="20" font-weight="700" text-anchor="middle">ping</text>
+  <text x="100" y="130" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">"Can I reach it?"</text>
+  <text x="100" y="175" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">reply = reachable</text>
+  <text x="100" y="193" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">timed out = not</text>
+  <rect x="192" y="60" width="160" height="180" rx="8" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="272" y="95" fill="#52b788" font-size="20" font-weight="700" text-anchor="middle">tracert</text>
+  <text x="272" y="130" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">"Where does it stop?"</text>
+  <text x="272" y="175" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">lists every hop</text>
+  <text x="272" y="193" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">(router) + time</text>
+  <rect x="364" y="60" width="160" height="180" rx="8" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="444" y="95" fill="#f4a261" font-size="20" font-weight="700" text-anchor="middle">netstat</text>
+  <text x="444" y="130" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">"Who is connected?"</text>
+  <text x="444" y="175" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">active TCP</text>
+  <text x="444" y="193" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">connections</text>
+  <rect x="536" y="60" width="160" height="180" rx="8" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="616" y="95" fill="#c77dff" font-size="20" font-weight="700" text-anchor="middle">nslookup</text>
+  <text x="616" y="130" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">"What IP has this name?"</text>
+  <text x="616" y="175" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">asks the</text>
+  <text x="616" y="193" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">DNS server</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="410" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Three main troubleshooting methods</text>
+  <text x="360.0" y="396" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Cable or hardware problem → bottom-up. Software problem → top-down. Not sure → bottom-up.</text>
+  <text x="100" y="62" fill="#52b788" font-size="15" font-weight="700" text-anchor="middle">Bottom-up</text>
+  <rect x="20" y="75" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="100" y="95" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">7 Application</text>
+  <rect x="20" y="111" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="100" y="131" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">6 Presentation</text>
+  <rect x="20" y="147" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="100" y="167" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">5 Session</text>
+  <rect x="20" y="183" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="100" y="203" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">4 Transport</text>
+  <rect x="20" y="219" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="100" y="239" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">3 Network</text>
+  <rect x="20" y="255" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="100" y="275" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">2 Data Link</text>
+  <rect x="20" y="291" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="100" y="311" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">1 Physical</text>
+  <line x1="198" y1="320" x2="198" y2="85" stroke="#52b788" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="335" y="62" fill="#f4a261" font-size="15" font-weight="700" text-anchor="middle">Top-down</text>
+  <rect x="255" y="75" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="335" y="95" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">7 Application</text>
+  <rect x="255" y="111" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="335" y="131" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">6 Presentation</text>
+  <rect x="255" y="147" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="335" y="167" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">5 Session</text>
+  <rect x="255" y="183" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="335" y="203" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">4 Transport</text>
+  <rect x="255" y="219" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="335" y="239" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">3 Network</text>
+  <rect x="255" y="255" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="335" y="275" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">2 Data Link</text>
+  <rect x="255" y="291" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="335" y="311" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">1 Physical</text>
+  <line x1="433" y1="85" x2="433" y2="320" stroke="#f4a261" stroke-width="3" marker-end="url(#ah)"/>
+  <text x="600" y="62" fill="#c77dff" font-size="15" font-weight="700" text-anchor="middle">Divide-and-conquer</text>
+  <rect x="520" y="75" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="600" y="95" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">7 Application</text>
+  <rect x="520" y="111" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="600" y="131" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">6 Presentation</text>
+  <rect x="520" y="147" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="600" y="167" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">5 Session</text>
+  <rect x="520" y="183" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="600" y="203" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">4 Transport</text>
+  <rect x="520" y="219" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="600" y="239" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">3 Network</text>
+  <rect x="520" y="255" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="600" y="275" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">2 Data Link</text>
+  <rect x="520" y="291" width="160" height="30" rx="4" fill="#0d1b2a" stroke="#8fa3b8" stroke-width="2"/>
+  <text x="600" y="311" fill="#e8eef5" font-size="12" font-weight="400" text-anchor="middle">1 Physical</text>
+  <text x="600" y="348" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">start in the middle,</text>
+  <text x="600" y="364" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">go up or down</text>
+</svg>

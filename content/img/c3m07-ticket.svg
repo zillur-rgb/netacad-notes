@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="230" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Life of a support ticket</text>
+  <text x="360.0" y="216" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Each person writes down what they did. The solution goes into the knowledge base for next time.</text>
+  <rect x="15" y="60" width="125" height="120" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="77.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">📞</text>
+  <text x="77.5" y="114" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">User reports</text>
+  <text x="77.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">support desk</text>
+  <line x1="142" y1="120" x2="154" y2="120" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="156" y="60" width="125" height="120" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="218.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🎫</text>
+  <text x="218.5" y="114" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">Trouble ticket</text>
+  <text x="218.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">symptoms, steps</text>
+  <line x1="283" y1="120" x2="295" y2="120" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="297" y="60" width="125" height="120" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="359.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🛠️</text>
+  <text x="359.5" y="114" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">Work order</text>
+  <text x="359.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">on-site visit</text>
+  <text x="359.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">if needed</text>
+  <line x1="424" y1="120" x2="436" y2="120" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="438" y="60" width="125" height="120" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="500.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">✅</text>
+  <text x="500.5" y="114" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">Solved</text>
+  <text x="500.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">update docs</text>
+  <line x1="565" y1="120" x2="577" y2="120" stroke="#8fa3b8" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="579" y="60" width="125" height="120" rx="10" fill="#0d1b2a" stroke="#ffd166" stroke-width="2"/>
+  <text x="641.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">📚</text>
+  <text x="641.5" y="114" fill="#ffd166" font-size="13" font-weight="700" text-anchor="middle">Knowledge base</text>
+  <text x="641.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">for next time</text>
+</svg>
