@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="330" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Red flags in a message or call</text>
+  <text x="360.0" y="316" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Any of these? Stop, verify through an OFFICIAL channel, then decide.</text>
+  <rect x="25" y="60" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="130.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">📨</text>
+  <text x="130.0" y="114" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">Unexpected</text>
+  <text x="130.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">you didn't ask for it</text>
+  <rect x="255" y="60" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="360.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">⏰</text>
+  <text x="360.0" y="114" fill="#e76f51" font-size="13" font-weight="700" text-anchor="middle">Urgent / threatening</text>
+  <text x="360.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">"now or you're fired"</text>
+  <rect x="485" y="60" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="590.0" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🔐</text>
+  <text x="590.0" y="114" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">Asks for secrets</text>
+  <text x="590.0" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">passwords, data</text>
+  <rect x="25" y="175" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="130.0" y="205" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">📎</text>
+  <text x="130.0" y="229" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">Odd link or file</text>
+  <text x="130.0" y="247" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">unexpected attachment</text>
+  <rect x="255" y="175" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#52b788" stroke-width="2"/>
+  <text x="360.0" y="205" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">✍️</text>
+  <text x="360.0" y="229" fill="#52b788" font-size="13" font-weight="700" text-anchor="middle">Strange language</text>
+  <text x="360.0" y="247" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">too polished or</text>
+  <text x="360.0" y="264" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">poor grammar</text>
+  <rect x="485" y="175" width="210" height="105" rx="10" fill="#0d1b2a" stroke="#ffd166" stroke-width="2"/>
+  <text x="590.0" y="205" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">💶</text>
+  <text x="590.0" y="229" fill="#ffd166" font-size="13" font-weight="700" text-anchor="middle">Unusual payment</text>
+  <text x="590.0" y="247" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">gift cards,</text>
+  <text x="590.0" y="264" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">new bank account</text>
+</svg>

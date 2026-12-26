@@ -96,3 +96,16 @@ window.ITS_ADD("its3m2", "IT Support Course 3", "Module 2: Troubleshooting Commo
   { level: "exam", q: "In stateless DHCPv6, what does the DHCPv6 server give the client?", options: ["The IPv6 address", "Only DNS server and domain name", "A MAC address", "Nothing"], answer: 1, why: "The address comes from SLAAC." },
   { level: "exam", q: "Which iproute2 command replaces netstat for sockets on Linux?", options: ["ip addr", "ss", "ifconfig", "dig"], answer: 1, why: "ip addr replaces ifconfig; ss replaces netstat." }
 ]);
+
+window.ITS_ADD("its3m3", "IT Support Course 3", "Module 3: Troubleshooting Common Security Issues", [
+  { level: "easy", q: "Which malware encrypts files and demands payment?", options: ["Adware", "Ransomware", "Rootkit", "Worm"], answer: 1, why: "Ransom = payment demand." },
+  { level: "easy", q: "Who leads the response to a serious security incident?", options: ["The user", "The CSIRT", "The printer vendor", "Marketing"], answer: 1, why: "Computer Security Incident Response Team." },
+  { level: "easy", q: "Which is a red flag in an email?", options: ["It's from a colleague you expected", "Urgent threat plus a link to 'verify your password'", "It has a signature", "It's in German"], answer: 1, why: "Urgency + request for credentials." },
+  { level: "tricky", q: "An attacker tries 'Winter2026!' on 3,000 accounts. Which attack?", options: ["Brute force", "Password spraying", "Credential stuffing", "DDoS"], answer: 1, why: "Few common passwords on many accounts." },
+  { level: "tricky", q: "Which attack family usually comes first?", options: ["DoS", "Reconnaissance", "Access", "Ransomware"], answer: 1, why: "Ping sweeps and port scans find weak targets." },
+  { level: "tricky", q: "What is the correct order for investigating an incident?", options: ["Escalate, logs, symptom", "Symptom, evidence, logs, diagnosis, escalate/document", "Delete logs, reboot, scan", "Diagnosis, symptom, evidence"], answer: 1, why: "Follow the steps in order so nothing is missed." },
+  { level: "interview", q: "Your 'CEO' emails asking you to buy gift cards urgently. Best response?", options: ["Buy them quickly", "Reply asking why", "Verify by calling the CEO on a known number", "Forward to all staff"], answer: 2, why: "Verify through an official channel; never via the suspicious message." },
+  { level: "interview", q: "An antivirus scan can't remove an infection. What is NOT a sensible next step?", options: ["Update definitions", "Scan in Safe Mode", "Run an offline scan", "Give the laptop back to the user as is"], answer: 3, why: "Clean and secure the device before returning it." },
+  { level: "exam", q: "What does non-repudiation provide?", options: ["Faster networks", "Proof so a person can't deny an action", "Free storage", "Hidden passwords"], answer: 1, why: "Logs, digital signatures and receipts." },
+  { level: "exam", q: "Passwords leaked from a shopping site are tried on a company VPN. Which attack?", options: ["Credential stuffing", "Pretexting", "Port scan", "Phreaking"], answer: 0, why: "Reused leaked credentials; defence: never reuse + MFA." }
+]);

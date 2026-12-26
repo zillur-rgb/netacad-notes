@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <rect width="720" height="270" rx="14" fill="#13283e"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="context-stroke"/></marker></defs>
+  <text x="360.0" y="32" fill="#e8eef5" font-size="18" font-weight="700" text-anchor="middle">Four families of network attacks</text>
+  <text x="360.0" y="256" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">Reconnaissance usually comes first: the attacker looks for the easy door.</text>
+  <rect x="20" y="60" width="155" height="140" rx="10" fill="#0d1b2a" stroke="#4cc9f0" stroke-width="2"/>
+  <text x="97.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🔭</text>
+  <text x="97.5" y="114" fill="#4cc9f0" font-size="13" font-weight="700" text-anchor="middle">Reconnaissance</text>
+  <text x="97.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">ping sweeps, port</text>
+  <text x="97.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">and vulnerability scans</text>
+  <line x1="177" y1="130" x2="193" y2="130" stroke="#4cc9f0" stroke-width="2" marker-end="url(#ah)"/>
+  <rect x="195" y="60" width="155" height="140" rx="10" fill="#0d1b2a" stroke="#f4a261" stroke-width="2"/>
+  <text x="272.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🔑</text>
+  <text x="272.5" y="114" fill="#f4a261" font-size="13" font-weight="700" text-anchor="middle">Access</text>
+  <text x="272.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">password attacks,</text>
+  <text x="272.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">credential harvesting</text>
+  <rect x="370" y="60" width="155" height="140" rx="10" fill="#0d1b2a" stroke="#c77dff" stroke-width="2"/>
+  <text x="447.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">🎭</text>
+  <text x="447.5" y="114" fill="#c77dff" font-size="13" font-weight="700" text-anchor="middle">Social engineering</text>
+  <text x="447.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">pretexting, phishing,</text>
+  <text x="447.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">greed, vanity</text>
+  <rect x="545" y="60" width="155" height="140" rx="10" fill="#0d1b2a" stroke="#e76f51" stroke-width="2"/>
+  <text x="622.5" y="90" fill="#e8eef5" font-size="24" font-weight="400" text-anchor="middle">💥</text>
+  <text x="622.5" y="114" fill="#e76f51" font-size="13" font-weight="700" text-anchor="middle">Denial of service</text>
+  <text x="622.5" y="132" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">flood of traffic or</text>
+  <text x="622.5" y="149" fill="#8fa3b8" font-size="12" font-weight="400" text-anchor="middle">bad packets; DDoS</text>
+</svg>
